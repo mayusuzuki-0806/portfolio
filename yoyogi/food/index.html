@@ -1,0 +1,507 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>YOYOGI CINEMA FESTIVAL</title>
+
+<!--ビューポート-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<link href="../css/reset.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+
+<!-------------- 💚💚💚jQuery本体💚💚💚 ------------->
+<script src="../js/jquery-1.11.2.min.js"></script>
+
+<!-------------- 💚💚💚ハンバーガーメニュー💚💚💚 ------------->
+<script src="../js/menu.js" defer></script>
+
+<script src="../js/lightbox2-dev/dist/js/lightbox-plus-jquery.min.js"></script>
+<link href="../js/lightbox2-dev/dist/css/lightbox.css" rel="stylesheet">
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+
+<!--ready関数-->
+<script>
+$(function() {
+    $('.foods .foods-image img').hover(function() {
+        $(this).attr('src', $(this).attr('src').replace('_off', '_on'));
+    }, function() {
+        $(this).attr('src', $(this).attr('src').replace('_on', '_off'));
+    });
+    });
+</script>
+
+<script>
+$(function() {
+
+    lightbox.option({
+        'resizeDuration': 200,
+        'wrapAround': false
+    });
+
+});
+</script>
+
+</head>
+
+<body class="foods">
+
+<!----------------- 💚💚💚予約ボタン💚💚💚 ----------------->
+<div class="reserve-button">
+    <a class="footer_animation" href="../ticket/index.html">
+        <img src="../img/img-jp31.png" alt="チケット" width="274" height="123">
+    </a>
+</div>
+
+<!----------------- 💚💚💚予約ボタンSP💚💚💚 ----------------->
+<div class="reserve-button-sp">
+    <a class="footer_animation" href="../ticket/index.html">
+        <img src="../img/img-jp10.png" alt="チケット" width="203" height="95">
+    </a>
+</div>
+
+<!----------------- 💚💚💚ヘッダー💚💚💚 ----------------->
+<header>
+    <h1><a href="../index.html"><img src="../img/YCF.png" alt="代々木映画祭" width="65"></a></h1>
+
+
+      <nav>
+          <ul>
+              <li><a href="../line-up/index.html">Movies</a></li>
+              <li><a href="../time_table/index.html">Time Table</a></li>
+              <li><a href="../food/index.html">Foods</a></li>
+              <li><a href="../goods/index.html">Goods</a></li>
+              <li><a href="../access/index.html">Access</a></li>
+              <li><a href="../contact/index.html">Contact</a></li>
+          </ul>
+      </nav>
+
+    <div id="navArea">
+    <nav>
+        <ul>
+            <li><a href="../line-up/index.html">Movies</a></li>
+            <li><a href="../time_table/index.html">Time Table</a></li>
+            <li><a href="../food/index.html">Foods</a></li>
+            <li><a href="../goods/index.html">Goods</a></li>
+            <li><a href="../access/index.html">Access</a></li>
+            <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+    </nav>
+    <button class="toggle_btn" aria-label="メニュー" aria-expanded="false">
+        <span></span><span></span><span></span>
+    </button>
+    <div id="mask"></div>
+    </div>
+</header>
+
+
+<main>
+   <!-- FOODS MAIN -->
+<div class="foods-main">
+
+    <div class="foods-stamp">
+        <img src="../img/food/stamp.png" alt="BITE TIME!">
+    </div>
+
+    <div class="foods-main-text">
+        <h1 class="foods-main-title">FOOD</h1>
+        <p class="foods-main-copy">
+            映画と一緒に楽しみたい、とっておきのフード。<br>
+            こだわりの味わいで、フェスティバルをもっと特別に。
+        </p>
+    </div>
+
+</div>
+
+
+<!-- FOODS LIST -->
+<div class="foods-list">
+
+    <!-- 1段目 -->
+    <div class="foods-box-base">
+
+        <!-- 01 ルーローハン -->
+        <div class="foods-menu foods-menu-ruro">
+
+
+    <div class="foods-menu-frame">
+
+            <div class="foods-image">
+                <p class="foods-number">01</p>
+    <img class="ruro" src="../img/food/ruro_off.png" alt="ルーローハン">        
+</div>
+            <p class="foods-menu-name">TAIPEI BOWL CLUB</p>
+  <hr class="foods-menu-line">
+            <div class="foods-menu-info">
+                <div class="foods-price">
+                <p>ルーローハン</p>
+                <p>¥900</p>
+                </div>
+                <div class="foods-price">
+                <p>パクチーのせ</p>
+                <p>¥950</p>
+                </div>
+                <div class="foods-price">
+                <p>煮卵トッピング</p>
+                <p>¥100</p>
+                </div>
+  <hr class="foods-menu-line">
+                <p class="foods-info">
+                    八角や五香粉でじっくり煮込んだ豚肉。
+                    特製の甘辛ダレが染み込む台湾の定番ごはん。
+                </p>
+                <br>
+                <br>
+                 <a class="foods-instagram" href="https://www.instagram.com/">
+                 <img class="igpc" src="../img/food/IGPC.png" alt="Instagram">
+                 </a>
+            </div>
+    </div>
+        </div>
+
+        <!-- 02 カレー -->
+        <div class="foods-menu foods-menu-curry">
+
+    <div class="foods-menu-frame">
+            <div class="foods-image">
+                <p class="foods-number">02</p>
+    <img class="curry"src="../img/food/curry_off.png" alt="カレー">   
+</div>
+
+            <p class="foods-menu-name">SPICE RIOT</p>
+
+ <hr class="foods-menu-line">
+            <div class="foods-menu-info">
+                <div class="foods-price">
+                <p>チキンカレー</p>
+                <p>¥1,000</p>
+                </div>
+                <div class="foods-price">
+                <p>キーマカレー</p>
+                <p>¥950</p>
+                </div>
+                <div class="foods-price">
+                <p>あいがけ</p>
+                <p>¥1,200</p>
+                </div>
+  <hr class="foods-menu-line">
+                <p class="foods-info">
+                    種類のスパイスを独自にブレンド。
+                    香り・辛さ・コクが調和するオリジナルカレー。
+                </p>
+                <br>
+                <br>
+                 <a class="foods-instagram" href="https://www.instagram.com/">
+                 <img class="igpc" src="../img/food/IGPC.png" alt="Instagram">
+                 </a>            </div>
+    </div>
+        </div>
+        
+
+        <!-- 03 ホットドッグ -->
+        <div class="foods-menu foods-menu-hotdog">
+
+    <div class="foods-menu-frame">
+            <div class="foods-image">
+                <p class="foods-number">03</p>
+    <img class="hotdog"src="../img/food/hotdog_off.png" alt="ホットドッグ">
+           </div>
+
+            <p class="foods-menu-name">DOG HOUSE TOKYO</p>
+  
+  <hr class="foods-menu-line">
+            <div class="foods-menu-info">
+                <div class="foods-price">
+                <p>クラシックドッグ</p>
+                <p>¥800</p>
+                </div>
+                <div class="foods-price">
+                <p>チーズドッグ</p>
+                <p>¥900</p>
+                </div>
+                <div class="foods-price">
+                <p>チリドッグ</p>
+                <p>¥950</p>
+                </div>
+                
+  <hr class="foods-menu-line">
+                <p class="foods-info">
+                    ジューシーなソーセージを香ばしいバンズでサンド。
+                    素材の旨みをシンプルに楽しむ一品。
+                </p>
+                <br>
+                <br>
+                 <a class="foods-instagram" href="https://www.instagram.com/">
+                 <img class="igpc" src="../img/food/IGPC.png" alt="Instagram">
+                 </a>            </div>
+    </div>
+        </div>
+
+    </div><!-- 1段目終了 -->
+
+
+    <!-- 2段目 -->     
+    <div class="foods-box-base">
+ <!-- 04 レモンサワー -->
+        <div class="foods-menu foods-menu-sour">
+
+    <div class="foods-menu-frame">
+            <div class="foods-image">
+                <p class="foods-number">04</p>
+    <img class="sour"src="../img/food/sour_off.png" alt="レモンサワー">
+             </div>
+
+            <p class="foods-menu-name">SOUR HOUR</p>
+
+  <hr class="foods-menu-line">
+            <div class="foods-menu-info">
+                <div class="foods-price">
+                <p>レモンサワー</p>
+                <p>¥700</p>
+                </div>
+                <div class="foods-price">
+                <p>はちみつレモンサワー</p>
+                <p>¥750</p>
+                </div>
+                <div class="foods-price">
+                <p>塩レモンサワー</p>
+                <p>¥750</p>
+                </div>
+                
+  <hr class="foods-menu-line">
+                <p class="foods-info">
+                    国産レモンをたっぷり使用。
+                    フレッシュな酸味と炭酸の爽快感が広がる一杯。
+                </p>
+                <br>
+                <br>
+                <a class="foods-instagram" href="https://www.instagram.com/">
+                 <img class="igpc" src="../img/food/IGPC.png" alt="Instagram">
+                 </a>            
+                </div>
+                </div>
+                </div>
+        <!-- 05 焼き菓子 -->
+        <div class="foods-menu foods-menu-sweets">
+            
+    <div class="foods-menu-frame">
+            <div class="foods-image">
+                <p class="foods-number">05</p>
+    <img class="sweets"src="../img/food/sweeets_off.png" alt="焼き菓子">
+              </div>
+
+            <p class="foods-menu-name">LITTLE OVEN</p>
+
+<hr class="foods-menu-line">
+            <div class="foods-menu-info">
+                 <div class="foods-price">
+                <p>チョコチップクッキー</p>
+                <p>¥350</p>
+                 </div>
+                <div class="foods-price">
+                <p>ベリースコーン</p>
+                <p>¥400</p>
+                </div>
+                 <div class="foods-price">
+                <p>マフィン</p>
+                <p>¥400</p>
+                 </div>
+  <hr class="foods-menu-line">
+                <p class="foods-info">
+                    国産・オーガニック素材を厳選。<br>
+                    ひとつひとつ丁寧に焼き上げた風味豊かな焼き菓子。
+                </p>
+                <br>
+                <a class="foods-instagram" href="https://www.instagram.com/">
+                 <img class="igpc" src="../img/food/IGPC.png" alt="Instagram">
+                 </a>
+            </div>
+    </div>
+        </div>
+        <!-- 06 コーヒー -->
+        <div class="foods-menu foods-menu-coffee">
+            
+    <div class="foods-menu-frame">
+            <div class="foods-image">
+                <p class="foods-number">06</p>
+    <img class="coffee"src="../img/food/coffee_off.png" alt="コーヒー">            
+</div>
+
+            <p class="foods-menu-name">FRAME COFFEE</p>
+
+<hr class="foods-menu-line">
+            <div class="foods-menu-info">
+                <div class="foods-price">
+                <p>ハンドドリップ(HOT)</p>
+                <p>¥600</p>
+                </div>
+                 <div class="foods-price">
+                <p>アイスコーヒー</p>
+                <p>¥600</p>
+                 </div>
+                <div class="foods-price">
+                <p>カフェラテ</p>
+                <p>¥650</p>
+                </div>
+  <hr class="foods-menu-line">
+                <p class="foods-info">
+                    豆ごとの個性を楽しめるスペシャリティコーヒー。
+                    ハンドドリップで豊かな香りと風味を引き出します。
+                </p>
+                <br>
+                <br>
+                 <a class="foods-instagram" href="https://www.instagram.com/">
+                 <img class="igpc" src="../img/food/IGPC.png" alt="Instagram">
+                 </a>            
+                </div>
+    </div>
+        </div>
+    </div><!-- 2段目終了 -->
+
+
+    <!-- 3段目 -->
+ <div class="foods-box-base foods-box-last">
+
+        <!-- 07 バーガー -->
+        <div class="foods-menu foods-menu-burger">
+    <div class="foods-menu-frame">
+            <div class="foods-image">
+                <p class="foods-number">07</p>
+    <img class="burger"src="../img/food/burger_off.png" alt="ハンバーガー">
+             </div>
+             <p class="foods-menu-name">BUN & BANG</p>
+
+<hr class="foods-menu-line">
+            <div class="foods-menu-info">
+                <div class="foods-price">
+                <p>クラシックチーズ</p>
+                <p>¥1,200</p>
+                </div>
+                <div class="foods-price">
+                <p>ダブルスマッシュ</p>
+                <p>¥1,500</p>
+                </div>
+                <div class="foods-price">
+                <p>スパイシーBBQ</p>
+                <p>¥1,300</p>
+                </div>
+  <hr class="foods-menu-line">
+                <p class="foods-info">
+                   香ばしく焼き上げたビーフパティととろけるチーズが主役。
+                    素材の旨みを豪快に味わう本格バーガー。
+                </p>
+                <br>
+                 <a class="foods-instagram" href="https://www.instagram.com/">
+                 <img class="igpc" src="../img/food/IGPC.png" alt="Instagram">
+                 </a>            
+                </div>
+        </div>
+    </div>
+        <!-- 08 ビール -->
+<div class="foods-menu foods-menu-beer">
+
+    <div class="foods-menu-frame">
+
+        <div class="foods-image">
+            <p class="foods-number">08</p>
+    <img class="beer"src="../img/food/beer_off.png" alt="ビール">
+       </div>
+
+        <p class="foods-menu-name">SUNNY LAGER CLUB</p>
+
+        <hr class="foods-menu-line">
+
+        <div class="foods-menu-info">
+
+            <div class="foods-price">
+                <p>SUNNY LAGER</p>
+                <p>¥800</p>
+            </div>
+
+            <div class="foods-price">
+                <p>CITRUS IPA</p>
+                <p>¥900</p>
+            </div>
+
+            <div class="foods-price">
+                <p>DARK STOUT</p>
+                <p>¥900</p>
+            </div>
+
+            <hr class="foods-menu-line">
+
+            <p class="foods-info">
+                ホップの華やかな香りと、麦芽の豊かな味わいを楽しむ
+                クラフトビール。個性豊かな一杯で映画の余韻に乾杯！
+            </p>
+            <br>
+            <br>
+            <a class="foods-instagram" href="https://www.instagram.com/">
+                 <img class="igpc" src="../img/food/IGPC.png" alt="Instagram">
+                 </a>
+
+        </div>
+    </div>
+    </div>
+    </div><!-- 3段目終了 -->
+</div>
+</main>
+
+<!-------------- 💚💚💚フッター💚💚💚 ----------------->
+<footer>
+
+<nav>
+    <ul>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../line-up/index.html">Movies</a></div>
+            <span class="footerjp">作品情報</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../time_table/index.html">Time Table</a></div>
+            <span class="footerjp">タイムテーブル</span></div>
+        </li>        <li><div class="footerlist">
+            <div class="footerlink"><a href="../food/index.html">Foods</a></div>
+            <span class="footerjp">出展者情報</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../goods/index.html">Goods</a></div>
+            <span class="footerjp">公式グッズ</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../access/index.html">Access</a></div>
+            <span class="footerjp">アクセス</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../contact/index.html">Contact</a></div>
+            <span class="footerjp">お問い合わせ</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../privacy_policy/index.html">Privacy Policy</a></div>
+            <span class="footerjp">プライバシーポリシー</span></div>
+        </li>        
+    </ul>
+</nav>
+
+<div class="footerlogo">
+    <img src="../img/YCF.png" alt="代々木映画祭" width="80">
+</div>
+
+<div class="snsicon">
+    <a href="#"><img src="../img/Instacon.png" alt="公式インスタグラム"height="25"></a>
+    <a href="#"><img src="../img/Xicon.png" alt="公式エックス" height="25"></a>
+</div>
+
+<div class="copyright">
+    <p>@2026 Yoyogi Cinema Festival</p>
+</div>
+</footer>
+
+
+</body>
+</html>

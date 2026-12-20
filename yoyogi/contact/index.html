@@ -1,0 +1,212 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>YOYOGI CINEMA FESTIVAL</title>
+
+<!--ビューポート-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="../css/reset.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+
+<!-------------- 💚💚💚jQuery本体💚💚💚 ------------->
+<script src="../js/jquery-1.11.2.min.js"></script>
+<!-------------- 💚💚💚ハンバーガーメニュー💚💚💚 ------------->
+<script src="../js/menu.js" defer></script>
+
+<!--ready関数-->
+<script>
+$(function () {
+  // 動きを減らす設定のときは、jQuery の動きを止める
+  $.fx.off = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  //.accordion_oneの中の.accordion_headerがクリックされたら
+  $('.accordion_one .accordion_header').click(function () {
+    //クリックされた.accordion_oneの中の.accordion_headerに隣接する.accordion_innerが開いたり閉じたりする。
+    $(this).next('.accordion_inner').slideToggle();
+    //開いているかどうか（aria-expanded）を切り替える
+    $(this).attr('aria-expanded', $(this).attr('aria-expanded') === 'true' ? 'false' : 'true');
+    //クリックされた.accordion_header以外の.accordion_headerに隣接する.accordion_innerを閉じる
+    $('.accordion_one .accordion_header').not(this).next('.accordion_inner').slideUp();
+    $('.accordion_one .accordion_header').not(this).attr('aria-expanded', 'false');
+  });
+});
+</script>
+
+<!----------------- フォント ----------------->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="CONTACT">
+
+
+<!----------------- 💚💚💚予約ボタン💚💚💚 ----------------->
+<div class="reserve-button">
+    <a class="footer_animation" href="../ticket/index.html">
+        <img src="../img/img-jp31.png" alt="チケット" width="274" height="123">
+    </a>
+</div>
+
+<!----------------- 💚💚💚予約ボタンSP💚💚💚 ----------------->
+<div class="reserve-button-sp">
+    <a class="footer_animation" href="../ticket/index.html">
+        <img src="../img/img-jp10.png" alt="チケット" width="203" height="95">
+    </a>
+</div>
+
+
+<!----------------- 💚💚💚ヘッダー💚💚💚 ----------------->
+<header class="top_mgb">
+    <h1><a href="../index.html"><img src="../img/YCF.png" alt="代々木映画祭" width="65"></a></h1>
+
+	<nav>
+        <ul>
+            <li><a href="../line-up/index.html">Movies</a></li>
+            <li><a href="../time_table/index.html">Time Table</a></li>
+            <li><a href="../food/index.html">Foods</a></li>
+            <li><a href="../goods/index.html">Goods</a></li>
+            <li><a href="../access/index.html">Access</a></li>
+            <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div id="navArea">
+    <nav>
+        <ul>
+            <li><a href="../line-up/index.html">Movies</a></li>
+            <li><a href="../time_table/index.html">Time Table</a></li>
+            <li><a href="../food/index.html">Foods</a></li>
+            <li><a href="../goods/index.html">Goods</a></li>
+            <li><a href="../access/index.html">Access</a></li>
+            <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+    </nav>
+    <button class="toggle_btn" aria-label="メニュー" aria-expanded="false">
+        <span></span><span></span><span></span>
+    </button>
+    <div id="mask"></div>
+    </div>
+
+</header>
+<!--//100%の部分-->
+
+<!--コンテンツは1200px-->
+<main>
+<div id="wrapper">
+            <div class="contact_p_mg">
+                <h1 class="contact_text">CONTACT</h1>
+                <p class="contact_center ticket_sp_color_s">お問合せ</p>
+            </div>
+            <p class="contact_center contact_p_mg contact_p_txt">本フェスティバルに関するお問合せは、<br class="sp-only">下記お問合せフォームよりお願いします。</p>
+
+
+<form method="post" action="xxxxxxxx.cgi">
+<p class="contact_center">  ＜お問合せフォーム＞</p>
+<table class="table-design contact_center">
+  <tr>
+      <th>メールアドレス<span>*</span><p class="contact_p">e-mail address</p></th>
+      <td><input placeholder="×××××@example.com" type="text" name="email"></td>
+  </tr>
+  <tr>
+      <th>確認用メールアドレス<span>*</span><p class="contact_p">e-mail address</p></th>
+      <td><input placeholder="×××××@example.com" type="text" name="email(確認用)"></td>
+  </tr>
+  <tr>
+      <th>お名前<span>*</span><p class="contact_p">your name</p></th>
+      <td><input placeholder="山田　太郎" type="text" name="お名前"></td>
+  </tr>
+  <tr>
+      <th>性別<span>*</span><p class="contact_p">sex</p></th>
+      <td>
+          <input type="radio" name="性別(必須)" value="男性"> 男性
+          <input type="radio" name="性別(必須)" value="女性" checked> 女性
+          <input type="radio" name="性別(必須)" value="その他"> その他
+      </td>
+  </tr>
+  <tr>
+      <th>郵便番号<p class="contact_p">postcode</p></th>
+      <td><input placeholder="123" type="text" name="郵便番号1"> - <input placeholder="4567" type="text" name="郵便番号2"></td>
+  </tr>
+  <tr>
+      <th>お問合せ内容<span>*</span><p class="contact_p">Inquiry details</p></th>
+      <td><textarea placeholder="こちらにお問合せ内容をご入力ください。" name="お問合せ内容"></textarea></td>
+  </tr>
+  <tr>
+      <th><span>*</span>は必須項目です。</th>
+      <td><input class="contact_btn contact_btm" type="submit" value="メールを送信する"> <input class="contact_btn" type="reset" value="リセット"></td>
+  </tr>
+</table>
+</form>
+
+</main>
+
+
+
+
+<!-------------- 💚💚💚フッター💚💚💚 ----------------->
+<footer>
+
+<nav>
+    <ul>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../line-up/index.html">Movies</a></div>
+            <span class="footerjp">作品情報</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../time_table/index.html">Time Table</a></div>
+            <span class="footerjp">タイムテーブル</span></div>
+        </li>        <li><div class="footerlist">
+            <div class="footerlink"><a href="../food/index.html">Foods</a></div>
+            <span class="footerjp">出展者情報</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../goods/index.html">Goods</a></div>
+            <span class="footerjp">公式グッズ</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../access/index.html">Access</a></div>
+            <span class="footerjp">アクセス</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../contact/index.html">Contact</a></div>
+            <span class="footerjp">お問い合わせ</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../privacy_policy/index.html">Privacy Policy</a></div>
+            <span class="footerjp">プライバシーポリシー</span></div>
+        </li>        
+    </ul>
+</nav>
+
+<div class="footerlogo">
+    <img src="../img/YCF.png" alt="代々木映画祭" width="80">
+</div>
+
+<div class="snsicon">
+    <a href="#"><img src="../img/Instacon.png" alt="公式インスタグラム"height="25"></a>
+    <a href="#"><img src="../img/Xicon.png" alt="公式エックス" height="25"></a>
+</div>
+
+<div class="copyright">
+    <p>@2026 Yoyogi Cinema Festival</p>
+</div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

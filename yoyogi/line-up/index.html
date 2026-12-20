@@ -1,0 +1,615 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>YOYOGI CINEMA FESTIVAL</title>
+
+<!--ビューポート-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="../css/reset.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+<!--jQuery本体-->
+<script src="../js/jquery-1.11.2.min.js"></script>
+
+<!--ready関数-->
+<script>
+$(function(){
+
+});
+</script>
+
+<!----------------- フォント ----------------->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="lineup">
+
+<!----------------- 💚💚💚予約ボタン💚💚💚 ----------------->
+<div class="reserve-button">
+    <a class="footer_animation" href="../ticket/index.html">
+        <img src="../img/img-jp31.png" alt="チケット" width="274" height="123">
+    </a>
+</div>
+
+<!----------------- 💚💚💚予約ボタンSP💚💚💚 ----------------->
+<div class="reserve-button-sp">
+    <a class="footer_animation" href="../ticket/index.html">
+        <img src="../img/img-jp10.png" alt="チケット" width="203" height="95">
+    </a>
+</div>
+
+
+
+
+<!-------------- 💚💚💚jQuery本体💚💚💚 ------------->
+<script src="../js/jquery-1.11.2.min.js"></script>
+
+<!-------------- 💚💚💚ハンバーガーメニュー💚💚💚 ------------->
+<script src="../js/menu.js" defer></script>
+
+
+<!--ready関数-->
+<script>
+$(function () {
+  // 動きを減らす設定のときは、jQuery の動きを止める
+  $.fx.off = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  //.accordion_oneの中の.accordion_headerがクリックされたら
+  $('.accordion_one .accordion_header').click(function () {
+    //クリックされた.accordion_oneの中の.accordion_headerに隣接する.accordion_innerが開いたり閉じたりする。
+    $(this).next('.accordion_inner').slideToggle();
+    //開いているかどうか（aria-expanded）を切り替える
+    $(this).attr('aria-expanded', $(this).attr('aria-expanded') === 'true' ? 'false' : 'true');
+    //クリックされた.accordion_header以外の.accordion_headerに隣接する.accordion_innerを閉じる
+    $('.accordion_one .accordion_header').not(this).next('.accordion_inner').slideUp();
+    $('.accordion_one .accordion_header').not(this).attr('aria-expanded', 'false');
+  });
+});
+</script>
+
+</header>
+<!--//100%の部分-->
+
+<!--コンテンツは1200px-->
+<!----------------- 💚💚💚ヘッダー💚💚💚 ----------------->
+<header class="top_mgb">
+    <h1><a href="../index.html"><img src="../img/YCF.png" alt="代々木映画祭" width="65"></a></h1>
+
+	<nav>
+        <ul>
+            <li><a href="../line-up/index.html">Movies</a></li>
+            <li><a href="../time_table/index.html">Time Table</a></li>
+            <li><a href="../food/index.html">Foods</a></li>
+            <li><a href="../goods/index.html">Goods</a></li>
+            <li><a href="../access/index.html">Access</a></li>
+            <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div id="navArea">
+    <nav>
+        <ul>
+            <li><a href="../line-up/index.html">Movies</a></li>
+            <li><a href="../time_table/index.html">Time Table</a></li>
+            <li><a href="../food/index.html">Foods</a></li>
+            <li><a href="../goods/index.html">Goods</a></li>
+            <li><a href="../access/index.html">Access</a></li>
+            <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+    </nav>
+    <button class="toggle_btn" aria-label="メニュー" aria-expanded="false">
+        <span></span><span></span><span></span>
+    </button>
+    <div id="mask"></div>
+    </div>
+</header>
+<!--//100%の部分-->
+
+
+<main>
+
+    <div class="wrapper">
+
+        <div class="title center">
+
+            <h1 class="top_mgb_2">MOVIE LINE UP</h1>
+
+        </div>
+
+
+        <!--6枚のサムネイル-->
+        <div class="section01">
+            <a href="#mc01"><img src="../img/star-lu01.png" alt="STAR" width="154" height="206" ></a>
+ 
+            <a href="#mc02"><img src="../img/kumono-lu01.png" alt="雲の郵便屋さん" width="155" height="205"></a>
+
+            <a href="#mc03"><img src="../img/starnokage-lu01.png" alt="スターの影" width="155" height="205"></a>
+
+            <a href="#mc04"><img src="../img/thesecondday-lu01.png" alt="昨日を変える日" width="156" height="208"></a>
+
+            <a href="#mc05"><img src="../img/natunosaigo-lu01.png" alt="夏の最後の地図" width="155" height="205"></a>
+
+            <a href="#mc06"><img src="../img/beacon-lu01.png" alt="BEACON" width="154" height="206"></a>
+
+
+        </div>
+
+        <div class="section02">
+        
+            <!-- film部分 -->
+            <div class="film">
+
+                <!--movie card部分-->
+                <div class="movie-card1">
+                    <div class="inner"> 
+
+                        <div class="day">
+                            <h2 id="mc01">10.24(SAT) 10:00~14:00</h2>
+
+                        </div>
+
+                        <div class="movie-type">
+                            <div class="box-left">
+                    
+                                <div class="poster">
+                                    <img src="../img/star-lu02.png" alt="STAR" width="288" height="383" >
+                                </div>
+                            </div>
+
+                            <div class="box-right">
+                                <h2>STAR　星を拾った夜</h2>
+
+                                <div class="info">
+                                    <div class="content01">
+                                        <div class="text-1-h">
+                                            <p>あらすじ</p>
+                                        </div>
+                                        <div class="text-2">
+                                            <p>情報</p>
+                                        </div>
+                                        <div class="text-3">                                
+                                            <p>監督</p>
+                                        </div>
+                                        <div class="text-4">                                    
+                                            <p>出演</p>
+                                        </div>
+                                        <div class="text-5-h">                                    
+                                            <p>予告編</p>
+                                        </div>    
+                                
+                                    </div>
+
+                                    <div class="content02">
+                                        <div class="text-6">
+                                            <p>山あいの小さな町に暮らす少年が、森の中で宇宙船からはぐれた不思議な生命体と出会う。言葉の通じない二人は、星空を手がかりに故郷へ帰る方法を探し始める。  </p>          
+                                        </div>
+                                        <div class="text-7">
+                                            <p>1985年7月19日公開/USA/112分/字幕</p>
+                                        </div>
+                                        <div class="text-8">
+                                            <p>アラン・ウィンスロー </p>
+                                        </div>
+                                        <div class="text-9">                                    
+                                            <p>ダニエル・リード、エミリー・カーター</p>
+                                        </div>
+                                        <div class="text-10">                                    
+                                            <img src="../img/video.png" alt="video" width="51" height="36">
+                                        </div>  
+                                    </div>      
+                                </div>
+                        
+                            </div>
+
+                    
+                        </div>
+                    
+                    
+                    </div>
+                </div>
+              
+
+
+
+                <div class="movie-card2">
+                    <div class="inner"> 
+
+                        <div class="day">
+                            <h2 id="mc02">10.24(SAT) 14:00~16:00</h2>
+
+                        </div>
+
+                        <div class="movie-type">
+
+                            <div class="box-left">
+                    
+                                <div class="poster">
+                                    <img src="../img/kumono-lu02.png" alt="雲の郵便屋さん" width="289" height="382"  >
+                                </div>
+                            </div>
+
+                            <div class="box-right">
+                                <h2>雲の郵便屋さん</h2>
+
+                                <div class="info">
+                                    <div class="content01">
+                                        <div class="text-1-h">
+                                            <p>あらすじ</p>
+                                        </div>
+                                        <div class="text-2">
+                                            <p>情報</p>
+                                        </div>
+                                        <div class="text-3">                                
+                                            <p>監督</p>
+                                        </div>
+                                        <div class="text-4">                                    
+                                            <p>声の出演</p>
+                                        </div>
+                                        <div class="text-5-h">                                    
+                                            <p>予告編</p>
+                                        </div>    
+                                    </div>
+                               
+
+                                    <div class="content02">
+                                        <div class="text-6">
+                                            <p>空の上で手紙を運ぶ小さな雲の配達人と、空を飛ぶのが苦手な見習いの少女。二人は、世界から忘れられかけた町へ最後の手紙を届けるため、大冒険に出発する。 </p>          
+                                        </div>
+                                        <div class="text-7">
+                                            <p>2025年3月14日公開/USA/96分/吹替版</p>
+                                        </div>
+                                        <div class="text-8">
+                                            <p>エリオット・ブルーム </p>
+                                        </div>
+                                        <div class="text-9">                                    
+                                            <p>ノア・ベネット、クロエ・ウィルソン</p>
+                                        </div>
+                                        <div class="text-10">                                    
+                                            <img src="../img/video.png" alt="video" width="51" height="36">
+                                        </div>  
+                                
+                            
+                                    </div>
+                                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="movie-card3">
+                    <div class="inner"> 
+
+                        <div class="day">
+                            <h2 id="mc03">10.24(SAT) 18:00~20:00</h2>
+
+                        </div>
+
+                        <div class="movie-type">
+
+                            <div class="box-left">
+                       
+                                <div class="poster">
+                                    <img src="../img/starnokage-lu02.png" alt="スターの影" width="289" height="383"  >
+                                </div>
+                            </div>
+
+                            <div class="box-right">
+                                <h2>スターの影</h2>
+
+                                <div class="info">
+                                    <div class="content01">
+                                        <div class="text-1-h">
+                                            <p>あらすじ</p>
+                                        </div>
+                                        <div class="text-2">
+                                            <p>情報</p>
+                                        </div>
+                                        <div class="text-3">                                
+                                            <p>監督</p>
+                                        </div>
+                                        <div class="text-4">                                    
+                                            <p>出演</p>
+                                        </div>
+                                        <div class="text-5-h">                                    
+                                            <p>予告編</p>
+                                        </div>    
+                                
+                                    </div>
+
+                                    <div class="content02">
+                                        <div class="text-6">
+                                            <p>一世を風靡したポップアイドル・美月。華やかなステージの裏側で、彼女は本当の自分を失いかけていた。引退を決意した夜、長年封印していた自作の歌をレコーディングする。 </p>          
+                                        </div>
+                                        <div class="text-7">
+                                            <p>1989年3月8日公開/日本/124分/劇場版</p>
+                                        </div>
+                                        <div class="text-8">
+                                            <p>藤崎玲子 </p>
+                                        </div>
+                                        <div class="text-9">                                    
+                                            <p>水野真帆子、岸本修二、中ノ川りつ子</p>
+                                        </div>
+                                        <div class="text-10">                                    
+                                            <img src="../img/video.png" alt="video" width="51" height="36">
+                                        </div>  
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                </div>  
+
+
+                <div class="movie-card4">
+                    <div class="inner"> 
+
+                        <div class="day">
+                            <h2 id="mc04">10.25(SUN) 10:00~12:00</h2>
+
+                        </div>
+
+                        <div class="movie-type">
+
+                            <div class="box-left">
+                        
+                                <div class="poster">
+                                    <img src="../img/thesecondday-lu02.png" alt="The Second DAy" width="289" height="382"  >
+                                </div>
+                            </div>
+
+                            <div class="box-right">
+                                <h2>The Second Day</h2>
+
+                                <div class="info">
+                                    <div class="content01">
+                                            <div class="text-1-h">
+                                                <p>あらすじ</p>
+                                            </div>
+                                            <div class="text-2">
+                                                <p>情報</p>
+                                            </div>
+                                            <div class="text-3">                                
+                                                <p>監督</p>
+                                            </div>
+                                            <div class="text-4">                                    
+                                                <p>出演</p>
+                                            </div>
+                                            <div class="text-5-h">                                    
+                                                <p>予告編</p>
+                                            </div>    
+                                
+                                    </div>
+
+                                    <div class="content02">
+                                        <div class="text-6">
+                                            <p>科学者の青年は、父が失踪した日の過去へ戻る方法を発見する。たった一つの出来事を変えればすべてが救われるはずだったが、過去を変えるたび、現在から記憶が消えていく。 </p>          
+                                        </div>
+                                        <div class="text-7">
+                                            <p>1988年10月7日公開/USA/119分/字幕</p>
+                                        </div>
+                                        <div class="text-8">
+                                            <p>マイケル・グレイヴス </p>
+                                        </div>
+                                        <div class="text-9">                                    
+                                            <p>クリストファ・ベイル、ローラ・ヘイズ</p>
+                                        </div>
+                                        <div class="text-10">                                    
+                                            <img src="../img/video.png" alt="video" width="51" height="36">
+                                        </div>  
+
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>  
+
+                <div class="movie-card5">
+                    <div class="inner"> 
+
+                        <div class="day">
+                            <h2 id="mc05">10.25(SUN) 14:00~16:00</h2>
+
+                        </div>
+
+                        <div class="movie-type">
+
+                            <div class="box-left">
+                        
+                                <div class="poster">
+                                    <img src="../img/natunosaigo-lu02.png" alt="夏の最後の地図" width="289" height="382"  >
+                                </div>
+                            </div>
+
+                            <div class="box-right">
+                                <h2>夏の最後の地図</h2>
+
+                                <div class="info">
+                                    <div class="content01">
+                                        <div class="text-1-h">
+                                         <p>あらすじ</p>
+                                        </div>
+                                        <div class="text-2">
+                                            <p>情報</p>
+                                        </div>
+                                        <div class="text-3">                                
+                                            <p>監督</p>
+                                        </div>
+                                        <div class="text-4">                                    
+                                            <p>出演</p>
+                                        </div>
+                                        <div class="text-5-h">                                    
+                                            <p>予告編</p>
+                                        </div>    
+                                
+                                    </div>
+
+                                    <div class="content02">
+                                        <div class="text-6">
+                                            <p>夏休み最後の一日。少年三人は、町の古い映画館に隠された地図を見つける。夕方までに謎を解こうと自転車で町を駆け巡るうち、大人たちが長年隠してきた秘密にたどり着く。</p>          
+                                        </div>
+                                        <div class="text-7">
+                                            <p>1986年8月9日公開/日本/103分/劇場版</p>
+                                        </div>
+                                        <div class="text-8">
+                                            <p>高瀬直人</p>
+                                        </div>
+                                        <div class="text-9">                                    
+                                            <p>佐伯航、三浦健、石田悠介、大井不二夫</p>
+                                        </div>
+                                        <div class="text-10">                                    
+                                            <img src="../img/video.png" alt="video" width="51" height="36">
+                                        </div>  
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>  
+
+                <div class="movie-card6">
+                    <div class="inner"> 
+
+                        <div class="day">
+                            <h2 id="mc06">10.25(SUN) 18:00~20:00</h2>
+
+                        </div>
+
+                        <div class="movie-type">
+
+                            <div class="box-left">
+                        
+                                <div class="poster">
+                                    <img src="../img/beacon-lu02.png" alt="BEACON" width="289" height="381"  >
+                                </div>
+                            </div>
+
+                            <div class="box-right">
+                                <h2>BEACON 最後の灯台</h2>
+
+                                <div class="info">
+                                    <div class="content01">
+                                        <div class="text-1-h">
+                                            <p>あらすじ</p>
+                                        </div>
+                                        <div class="text-2">
+                                            <p>情報</p>
+                                        </div>
+                                        <div class="text-3">                                
+                                            <p>監督</p>
+                                        </div>
+                                        <div class="text-4">                                    
+                                            <p>出演</p>
+                                        </div>
+                                        <div class="text-5-h">                                    
+                                            <p>予告編</p>
+                                        </div>    
+                                
+                                    </div>
+
+                                    <div class="content02">
+                                        <div class="text-6">
+                                            <p>海辺のホテルを相続した女性は、閉鎖された灯台から毎晩同じ時刻に光が放たれていることに気づく。調査を始めると、二十年前に失踪した宿泊客の記録が見つかる。</p>          
+                                        </div>
+                                        <div class="text-7">
+                                            <p>2023年11月3日公開/UK/115分/字幕</p>
+                                        </div>
+                                        <div class="text-8">
+                                            <p>ソフィア・マルセル </p>
+                                        </div>
+                                        <div class="text-9">                                    
+                                            <p>エレーナ・ロッシ、マルク・デュラン</p>
+                                        </div>
+                                        <div class="text-10">                                    
+                                            <img src="../img/video.png" alt="video" width="51" height="36">
+                                        </div>  
+
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>  
+            </div>
+                
+        </div>
+        
+    </div>
+
+
+</main>
+
+
+
+
+
+<!-------------- 💚💚💚フッター💚💚💚 ----------------->
+<footer>
+
+<nav>
+    <ul>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../line-up/index.html">Movies</a></div>
+            <span class="footerjp">作品情報</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../time_table/index.html">Time Table</a></div>
+            <span class="footerjp">タイムテーブル</span></div>
+        </li>        <li><div class="footerlist">
+            <div class="footerlink"><a href="../food/index.html">Foods</a></div>
+            <span class="footerjp">出展者情報</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../goods/index.html">Goods</a></div>
+            <span class="footerjp">公式グッズ</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../access/index.html">Access</a></div>
+            <span class="footerjp">アクセス</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../contact/index.html">Contact</a></div>
+            <span class="footerjp">お問い合わせ</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../privacy_policy/index.html">Privacy Policy</a></div>
+            <span class="footerjp">プライバシーポリシー</span></div>
+        </li>        
+    </ul>
+</nav>
+
+<div class="footerlogo">
+    <img src="../img/YCF.png" alt="代々木映画祭" width="80">
+</div>
+
+<div class="snsicon">
+    <a href="#"><img src="../img/Instacon.png" alt="公式インスタグラム"height="25"></a>
+    <a href="#"><img src="../img/Xicon.png" alt="公式エックス" height="25"></a>
+</div>
+
+<div class="copyright">
+    <p>@2026 Yoyogi Cinema Festival</p>
+</div>
+</footer>
+
+
+<!★----------------- 予約ボタン ----------------->
+<!-- <div class="reserve-button_s sp-only">
+    <a class="footer_animation" href="#">
+        <img src="../img/img-jp11.png" alt="チケット" width="205" height="95">
+    </a>
+</div> -->
+
+
+
+</body>
+
+</html>

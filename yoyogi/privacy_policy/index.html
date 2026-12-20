@@ -1,0 +1,339 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>YOYOGI CINEMA FESTIVAL</title>
+
+<!--ビューポート-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="../css/reset.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+
+<!-------------- 💚💚💚jQuery本体💚💚💚 ------------->
+<script src="../js/jquery-1.11.2.min.js"></script>
+
+<!-------------- 💚💚💚ハンバーガーメニュー💚💚💚 ------------->
+<script src="../js/menu.js" defer></script>
+
+
+<!--ready関数-->
+<script>
+$(function () {
+  // 動きを減らす設定のときは、jQuery の動きを止める
+  $.fx.off = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  //.accordion_oneの中の.accordion_headerがクリックされたら
+  $('.accordion_one .accordion_header').click(function () {
+    //クリックされた.accordion_oneの中の.accordion_headerに隣接する.accordion_innerが開いたり閉じたりする。
+    $(this).next('.accordion_inner').slideToggle();
+    //開いているかどうか（aria-expanded）を切り替える
+    $(this).attr('aria-expanded', $(this).attr('aria-expanded') === 'true' ? 'false' : 'true');
+    //クリックされた.accordion_header以外の.accordion_headerに隣接する.accordion_innerを閉じる
+    $('.accordion_one .accordion_header').not(this).next('.accordion_inner').slideUp();
+    $('.accordion_one .accordion_header').not(this).attr('aria-expanded', 'false');
+  });
+});
+</script>
+
+<!----------------- フォント ----------------->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="privacy">
+
+<!----------------- 💚💚💚予約ボタン💚💚💚 ----------------->
+<div class="reserve-button">
+    <a class="footer_animation" href="../ticket/index.html">
+        <img src="../img/img-jp31.png" alt="チケット" width="274" height="123">
+    </a>
+</div>
+
+<!----------------- 💚💚💚予約ボタンSP💚💚💚 ----------------->
+<div class="reserve-button-sp">
+    <a class="footer_animation" href="../ticket/index.html">
+        <img src="../img/img-jp10.png" alt="チケット" width="203" height="95">
+    </a>
+</div>
+
+<!----------------- 💚💚💚ヘッダー💚💚💚 ----------------->
+<header>
+    <h1><a href="../index.html"><img src="../img/YCF.png" alt="代々木映画祭" width="65"></a></h1>
+
+      <nav>
+          <ul>
+              <li><a href="../line-up/index.html">Movies</a></li>
+              <li><a href="../time_table/index.html">Time Table</a></li>
+              <li><a href="../food/index.html">Foods</a></li>
+              <li><a href="../goods/index.html">Goods</a></li>
+              <li><a href="../access/index.html">Access</a></li>
+              <li><a href="../contact/index.html">Contact</a></li>
+          </ul>
+      </nav>
+    <div id="navArea">
+    <nav>
+        <ul>
+            <li><a href="../line-up/index.html">Movies</a></li>
+            <li><a href="../time_table/index.html">Time Table</a></li>
+            <li><a href="../food/index.html">Foods</a></li>
+            <li><a href="../goods/index.html">Goods</a></li>
+            <li><a href="../access/index.html">Access</a></li>
+            <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+    </nav>
+    <button class="toggle_btn" aria-label="メニュー" aria-expanded="false">
+        <span></span><span></span><span></span>
+    </button>
+    <div id="mask"></div>
+    </div>
+</header>
+<!--//100%の部分-->
+
+
+<section>
+<h1>PRIVACY POLICY</h1>
+<h2>プライバシーポリシー</h2>
+
+<div class="naiyoupc">
+
+    <p>
+        代々木映画祭実行委員会（以下「当方」）は、以下の通り個人情報保護方針を定め、個人情報保護の仕組みを構築し、全従業員に個人情報保護の重要性の認識と取り組みを徹底させることにより、個人情報の保護を推進いたします。
+    </p>
+
+    <h3>個人情報の管理</h3>
+    <p>
+        当社は、以下の通り個人情報保護方針を定め、個人情報保護の仕組みを構築し、全従業員に個人情報保護の重要性の認識と取り組みを徹底させることにより、個人情報の保護を推進いたします。
+    </p>
+
+    <h3>個人情報の利用目的</h3>
+    <p>
+        お客様からお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料の送付に利用いたします。
+    </p>
+
+    <h3>個人情報の第三者への開示・提供の禁止</h3>
+    <p>
+        当社は、以下の通り個人情報保護方針を定め、個人情報保護の仕組みを構築し、全従業員に個人情報保護の重要性の認識と取り組みを徹底させるこ当社は、お客様よりお預かりした個人情報を適切に管理し、次のいずれかに該当する場合を除き、個人情報を第三者に開示いたしません。
+        <div class="list">
+        <ul>
+            <li>お客様の同意がある場合。</li>
+            <li>お客様が希望されるサービスを行うために当社が業務を委託する業者に対して開示する場合。</li>
+            <li>法令に基づき開示すること>が必要である場合。とにより、個人情報の保護を推進いたします。</li>
+        </ul>
+        </div>
+    </p>
+
+    <h3>個人情報の安全対策</h3>
+    <p>
+        当社は、個人情報の正確性及び安全性確保のために、セキュリティに万全の対策を講じています。
+    </p>
+
+    <h3>ご本人の照会</h3>
+    <p>
+        お客様がご本人の個人情報の照会・修正・削除などをご希望される場合には、ご本人であることを確認の上、対応させていただきます。
+    </p>
+
+    <h3>法令、規範の遵守と見直し</h3>
+    <p>
+        当社は、保有する個人情報に関して適用される日本の法令、その他規範を遵守するとともに、本ポリシーの内容を適宜見直し、その改善に努めます。
+    </p>
+
+    <h3>お問い合わせ</h3>
+    <p>
+      当社の個人情報の取り扱いに関するお問い合わせは
+        <a href="../contact/index.html">お問い合わせフォーム</a>よりお気軽にお問い合わせください。
+      </p>
+
+
+</div>
+
+
+<div class="accordion_area">
+
+      <p>
+        代々木映画祭実行委員会（以下「当方」）は、以下の通り個人情報保護方針を定め、個人情報保護の仕組みを構築し、全従業員に個人情報保護の重要性の認識と取り組みを徹底させることにより、個人情報の保護を推進いたします。
+    </p>
+
+
+  <div class="accordion_one">
+    <button class="accordion_header" type="button" aria-expanded="false">
+        <h3>個人情報の管理</h3>
+      <span class="i_box"><i class="one_i"></i></span>
+    </button>
+    <div class="accordion_inner">
+      <div class="box_one">
+        <p class="txt_a_ac">
+                  当社は、以下の通り個人情報保護方針を定め、個人情報保護の仕組みを構築し、全従業員に個人情報保護の重要性の認識と取り組みを徹底させることにより、個人情報の保護を推進いたします。
+        </p>
+      </div>
+    </div>
+  </div>
+
+    <div class="accordion_one">
+    <button class="accordion_header" type="button" aria-expanded="false">
+        <h3>個人情報の利用目的</h3>
+      <span class="i_box"><i class="one_i"></i></span>
+    </button>
+    <div class="accordion_inner">
+      <div class="box_one">
+        <p class="txt_a_ac">
+                  お客様からお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料の送付に利用いたします。
+
+        </p>
+      </div>
+    </div>
+  </div>
+
+    <div class="accordion_one">
+    <button class="accordion_header" type="button" aria-expanded="false">
+        <h3>個人情報の第三者への開示・提供の禁止</h3>
+      <span class="i_box"><i class="one_i"></i></span>
+    </button>
+    <div class="accordion_inner">
+      <div class="box_one">
+        <p class="txt_a_ac">
+                  当社は、以下の通り個人情報保護方針を定め、個人情報保護の仕組みを構築し、全従業員に個人情報保護の重要性の認識と取り組みを徹底させるこ当社は、お客様よりお預かりした個人情報を適切に管理し、次のいずれかに該当する場合を除き、個人情報を第三者に開示いたしません。
+        <div class="list">
+        <ul>
+            <li>お客様の同意がある場合。</li>
+            <li>お客様が希望されるサービスを行うために当社が業務を委託する業者に対して開示する場合。</li>
+            <li>法令に基づき開示すること>が必要である場合。とにより、個人情報の保護を推進いたします。</li>
+        </ul>
+        </div>
+        </p>
+      </div>
+    </div>
+  </div>
+
+    <div class="accordion_one">
+    <button class="accordion_header" type="button" aria-expanded="false">
+        <h3>個人情報の安全対策</h3>
+      <span class="i_box"><i class="one_i"></i></span>
+    </button>
+    <div class="accordion_inner">
+      <div class="box_one">
+        <p class="txt_a_ac">
+                  当社は、個人情報の正確性及び安全性確保のために、セキュリティに万全の対策を講じています。
+
+        </p>
+      </div>
+    </div>
+
+    <div class="accordion_one">
+    <button class="accordion_header" type="button" aria-expanded="false">
+        <h3>ご本人の照会</h3>
+      <span class="i_box"><i class="one_i"></i></span>
+    </button>
+    <div class="accordion_inner">
+      <div class="box_one">
+        <p class="txt_a_ac">
+                  お客様がご本人の個人情報の照会・修正・削除などをご希望される場合には、ご本人であることを確認の上、対応させていただきます。
+
+        </p>
+      </div>
+    </div>
+  </div>
+
+    <div class="accordion_one">
+    <button class="accordion_header" type="button" aria-expanded="false">
+        <h3>法令、規範の遵守と見直し</h3>
+      <span class="i_box"><i class="one_i"></i></span>
+    </button>
+    <div class="accordion_inner">
+      <div class="box_one">
+        <p class="txt_a_ac">
+                  当社は、保有する個人情報に関して適用される日本の法令、その他規範を遵守するとともに、本ポリシーの内容を適宜見直し、その改善に努めます。
+
+        </p>
+      </div>
+    </div>
+  </div>
+
+    <div class="accordion_one">
+    <button class="accordion_header" type="button" aria-expanded="false">
+        <h3>お問い合わせ</h3>
+      <span class="i_box"><i class="one_i"></i></span>
+    </button>
+    <div class="accordion_inner">
+      <div class="box_one">
+        <p class="txt_a_ac">
+                当社の個人情報の取り扱いに関するお問い合わせは
+        <a href="../contact/index.html">お問い合わせフォーム</a>よりお気軽にお問い合わせください。
+
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  
+</div>
+
+</section>
+
+<!-------------- 💚💚💚フッター💚💚💚 ----------------->
+<footer>
+
+<nav>
+    <ul>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../line-up/index.html">Movies</a></div>
+            <span class="footerjp">作品情報</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../time_table/index.html">Time Table</a></div>
+            <span class="footerjp">タイムテーブル</span></div>
+        </li>        <li><div class="footerlist">
+            <div class="footerlink"><a href="../food/index.html">Foods</a></div>
+            <span class="footerjp">出展者情報</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../goods/index.html">Goods</a></div>
+            <span class="footerjp">公式グッズ</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../access/index.html">Access</a></div>
+            <span class="footerjp">アクセス</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../contact/index.html">Contact</a></div>
+            <span class="footerjp">お問い合わせ</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../privacy_policy/index.html">Privacy Policy</a></div>
+            <span class="footerjp">プライバシーポリシー</span></div>
+        </li>        
+    </ul>
+</nav>
+
+<div class="footerlogo">
+    <img src="../img/YCF.png" alt="代々木映画祭" width="80">
+</div>
+
+<div class="snsicon">
+    <a href="#"><img src="../img/Instacon.png" alt="公式インスタグラム"height="25"></a>
+    <a href="#"><img src="../img/Xicon.png" alt="公式エックス" height="25"></a>
+</div>
+
+<div class="copyright">
+    <p>@2026 Yoyogi Cinema Festival</p>
+</div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

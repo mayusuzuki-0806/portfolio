@@ -1,0 +1,286 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>YOYOGI CINEMA FESTIVAL</title>
+
+<!--ビューポート-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="../css/reset.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+
+<!-------------- 💚💚💚jQuery本体💚💚💚 ------------->
+<script src="../js/jquery-1.11.2.min.js"></script>
+
+<!-------------- 💚💚💚ハンバーガーメニュー💚💚💚 ------------->
+<script src="../js/menu.js" defer></script>
+
+
+<!--ready関数-->
+<script>
+$(function () {
+  // 動きを減らす設定のときは、jQuery の動きを止める
+  $.fx.off = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  //.accordion_oneの中の.accordion_headerがクリックされたら
+  $('.accordion_one .accordion_header').click(function () {
+    //クリックされた.accordion_oneの中の.accordion_headerに隣接する.accordion_innerが開いたり閉じたりする。
+    $(this).next('.accordion_inner').slideToggle();
+    //開いているかどうか（aria-expanded）を切り替える
+    $(this).attr('aria-expanded', $(this).attr('aria-expanded') === 'true' ? 'false' : 'true');
+    //クリックされた.accordion_header以外の.accordion_headerに隣接する.accordion_innerを閉じる
+    $('.accordion_one .accordion_header').not(this).next('.accordion_inner').slideUp();
+    $('.accordion_one .accordion_header').not(this).attr('aria-expanded', 'false');
+  });
+});
+</script>
+
+<!----------------- フォント ----------------->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="ticket">
+
+<!----------------- 💚💚💚予約ボタン💚💚💚 ----------------->
+<div class="reserve-button">
+    <a class="footer_animation" href="../ticket/index.html">
+        <img src="../img/img-jp31.png" alt="チケット" width="274" height="123">
+    </a>
+</div>
+
+<!----------------- 💚💚💚予約ボタンSP💚💚💚 ----------------->
+<div class="reserve-button-sp">
+    <a class="footer_animation" href="../ticket/index.html">
+        <img src="../img/img-jp10.png" alt="チケット" width="203" height="95">
+    </a>
+</div>
+
+<!----------------- 💚💚💚ヘッダー💚💚💚 ----------------->
+<header class="top_mgb">
+    <h1><a href="../index.html"><img src="../img/YCF.png" alt="代々木映画祭" width="65"></a></h1>
+
+	<nav>
+        <ul>
+            <li><a href="../line-up/index.html">Movies</a></li>
+            <li><a href="../time_table/index.html">Time Table</a></li>
+            <li><a href="../food/index.html">Foods</a></li>
+            <li><a href="../goods/index.html">Goods</a></li>
+            <li><a href="../access/index.html">Access</a></li>
+            <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div id="navArea">
+    <nav>
+        <ul>
+            <li><a href="../line-up/index.html">Movies</a></li>
+            <li><a href="../time_table/index.html">Time Table</a></li>
+            <li><a href="../food/index.html">Foods</a></li>
+            <li><a href="../goods/index.html">Goods</a></li>
+            <li><a href="../access/index.html">Access</a></li>
+            <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+    </nav>
+    <button class="toggle_btn" aria-label="メニュー" aria-expanded="false">
+        <span></span><span></span><span></span>
+    </button>
+    <div id="mask"></div>
+    </div>
+</header>
+
+<!--//100%の部分-->
+
+<!--コンテンツは1200px-->
+
+<main>
+    <div class="ticket_div ticket_mgb">
+        <div>
+            <h1 class="ticket_text">TICKET</h1>
+            <p class="ticket_text ticket_sp_color_s">チケット情報</p>
+        </div>
+    </div>
+    <div class="ticket_SP_BG_1"></div>
+    <div class="ticket_center ticket_bgc_1 ticket_noise ticket_mgb ticket_SP_BG_2">
+        <div class="ticket_price ticket_mg_inner ticket_SP_DF">
+            <div class="ticket_bd ticket_star">
+                <img src="../img/img-jp18.png" alt="星のライン"  width=auto height=60%>
+            </div>
+            <div class="ticket_innner">
+                <div class="ticket_pd ticket_bd_b">
+                    <h2 class="ticket_text ticket_sp_color_b">TICKET PRICE</h2>
+                    <p class="ticket_text">チケット料金</p>
+                </div>
+                <div class="ticket_price_oya ticket_pd ticket_bd_b">
+                    <div>
+                        <p class="ticket_txt2">SINGLE MOVIE</p>
+                        <p class="ticket_txt_end">1作品チケット</p>
+                    </div>
+                    <div>
+                        <img class="ticket_line" src="../img/Ticket_Line.png" alt="罫線" width="60" height="2" >
+                    </div>
+                    <div>
+                        <p class="ticket_txt3">￥1,200</p>
+                    </div>
+                </div>
+                <div class="ticket_price_oya  ticket_pd ticket_bd_b">
+                    <div>
+                        <p class="ticket_txt2">1DAY TICKET</p>
+                        <p class="ticket_txt_end">1日券</p>
+                    </div>
+                    <div>
+                        <img class="ticket_line" src="../img/Ticket_Line.png" alt="罫線" width="60" height="2" >
+                    </div>
+                    <div>
+                        <p class="ticket_txt3">￥2,000</p>
+                    </div>
+                </div>   
+                <div class="ticket_price_oya  ticket_pd ticket_bd_b">
+                    <div>
+                        <p class="ticket_txt2">2DAYS TICKET</p>
+                        <p class="ticket_txt_end">2日券</p>
+                    </div>
+                    <div>
+                        <img class="ticket_line" src="../img/Ticket_Line.png" alt="罫線" width="60" height="2" >
+                    </div>
+                    <div>
+                        <p class="ticket_txt3">￥4,000</p>
+                    </div>
+                </div> 
+                <div class="ticket_div ticket_gap ticket_pd">
+                    <div class="ticket_text"><p>※チケットの払戻、交換、再発行はできません。<br>※チケットは会場では発券できません。<br>必ずコンビニで発券して会場までお越しください。</p></div>
+                    <div class="ticket_text ticket_df2">
+                        <a class="ticket_btn" href="#">チケット購入はこちら＞<p class="ticket_txt4_p">※外部サイトが開きます</p></a>
+                    </div>
+                </div>
+            </div>
+            <div class="ticket_bd ticket_star">
+                <img src="../img/img-jp18.png" alt="星のライン"  width=auto height=60%>
+            </div>
+        </div>
+    </div>
+    <div class="ticket_SP_BG_3"></div>
+
+    <div class="ticket_SP_PU_1"></div>
+    <div class="ticket_center ticket_bgc_2 ticket_noise ticket_SP_PU_2">
+                <div class="ticket_price ticket_mg_inner ticket_SP_DF">
+            <div class="ticket_bd ticket_star">
+                <img src="../img/img-jp18.png" alt="星のライン"  width=auto height=60%>
+            </div>
+                <div class="ticket_innner_2">
+                    <div class="ticket_pd ticket_bd_b ticket_bd_t">
+                        <h2 class="ticket_text ticket_sp_color_b">HOW TO BUY TICKETS</h2>
+                        <p class="ticket_text">チケットの購入方法</p>
+                    </div>
+                    <div class="ticket_pc ticket_div_p ticket_gap ticket_item ticket_bd_b">
+                        <div>
+                            <div class="ticket_p_center ticket_mgb_p ticket_img_center  ticket_step">
+                                <img class="ticket_SP_DF" src="../img/img-jp6.png" art="デスクトップ" width="154" height="137" >
+                                <div class="ticket_df">
+                                    <p class="ticket_txt3_p ticket_pc_mgr">01</p>
+                                    <p class="ticket_txt1_p ticket_txt1_p_fw">インターネットで</p>
+                                </div>
+                                <p class="ticket_div_p ticket_txt1_p">下記「チケット購入はこちら＞」<br class="pc-only">ボタンからチケットの購入が可能<br class="pc-only">です。</p>
+                            </div>
+                    </div>
+                    <div>
+                        <div class="ticket_pd_p ticket_p_center ticket_mgb_p ticket_img_center ticket_step">
+                            <img class="ticket_SP_DF" src="../img/img-jp3.png" alt="コンビニ" width="171" height="137" >
+                            <div class="ticket_df">
+                                <p class="ticket_txt3_p ticket_pc_mgr">02</p>
+                                <p class="ticket_txt1_p ticket_txt1_p_fw">コンビニで</p>
+                            </div>
+                            <p class="ticket_txt1_p "> コンビニ店内のマルチコピー機で<br class="pc-only">購入可能です。</p>
+                        </div>
+                    </div>
+                    <div class="ticket_pd_p ticket_p_center ticket_mgb_p ticket_SP_DF ticket_img_center ticket_mgr_p">
+                        <img class="ticket_SP_DF" src="../img/img-jp4.png" alt="チケット購入列" width="137" height="137" >
+                        <div class="ticket_df">
+                            <p class="ticket_txt3_p ticket_pc_mgr">03</p>
+                            <p class="ticket_txt1_p ticket_txt1_p_fw ticket_SP_B">当日会場で</p>
+                        </div>
+                        <p class="ticket_txt1_p">代々木公園イベント広場にて、<br class="pc-only">当日券の購入が可能です。</p>
+                    </div>
+                </div>
+                <div class="ticket_div ticket_gap_p ticket_pd ticket_bd_b ticket_pd_p">
+                    <p>チケットクリエイティブにて、各回上映開始時間まで販売中！<br>発券手数料、システム手数料は0円です。</p>
+                    <div class="ticket_text">
+                        <a class="ticket_btn" href="#">チケット購入はこちら＞<p class="ticket_txt4_p">※外部サイトが開きます</p></a>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="ticket_bd ticket_star">
+                <img src="../img/img-jp18.png" alt="星のライン"  width=auto height=60%>
+            </div>
+        </div>
+    </div>
+    <div class="ticket_SP_PU_3"></div>
+</main>
+
+<!-------------- 💚💚💚フッター💚💚💚 ----------------->
+<footer>
+
+<nav>
+    <ul>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../line-up/index.html">Movies</a></div>
+            <span class="footerjp">作品情報</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../time_table/index.html">Time Table</a></div>
+            <span class="footerjp">タイムテーブル</span></div>
+        </li>        <li><div class="footerlist">
+            <div class="footerlink"><a href="../food/index.html">Foods</a></div>
+            <span class="footerjp">出展者情報</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../goods/index.html">Goods</a></div>
+            <span class="footerjp">公式グッズ</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../access/index.html">Access</a></div>
+            <span class="footerjp">アクセス</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../contact/index.html">Contact</a></div>
+            <span class="footerjp">お問い合わせ</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="../privacy_policy/index.html">Privacy Policy</a></div>
+            <span class="footerjp">プライバシーポリシー</span></div>
+        </li>        
+    </ul>
+</nav>
+
+<div class="footerlogo">
+    <img src="../img/YCF.png" alt="代々木映画祭" width="80">
+</div>
+
+<div class="snsicon">
+    <a href="#"><img src="../img/Instacon.png" alt="公式インスタグラム"height="25"></a>
+    <a href="#"><img src="../img/Xicon.png" alt="公式エックス" height="25"></a>
+</div>
+
+<div class="copyright">
+    <p>@2026 Yoyogi Cinema Festival</p>
+</div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

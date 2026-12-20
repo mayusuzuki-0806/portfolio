@@ -1,0 +1,418 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>YOYOGI CINEMA FESTIVAL</title>
+
+<!--ビューポート-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="css/reset.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<!--jQuery本体-->
+<script src="js/jquery-1.11.2.min.js"></script>
+
+<!-- 横流し -->
+<script src="js/slick-1.8.1/slick/slick.min.js"></script>
+<link href="js/slick-1.8.1/slick/slick.css" rel="stylesheet">
+<link href="js/slick-1.8.1/slick/slick-theme.css" rel="stylesheet">
+
+
+<!-- ハンバーガーメニュー -->
+<script src="js/menu.js" defer></script>
+
+<!-- フェードイン -->
+<script src="js/jquery.inview-master/jquery.inview.min.js"></script>
+
+<!--ready関数-->
+<script>
+$(function(){
+  $('.movies').slick({
+    autoplay: true, // 自動でスクロール
+    autoplaySpeed: 0, // 自動再生のスライド切り替えまでの時間を設定
+    speed: 9000, // スライドが流れる速度を設定
+    cssEase: "linear", // スライドの流れ方を等速に設定
+    slidesToShow: 6, // 表示するスライドの数
+    swipe: false, // 操作による切り替えはさせない
+    arrows: false, // 矢印非表示
+    pauseOnFocus: false, // スライダーをフォーカスした時にスライドを停止させるか
+    pauseOnHover: false, // スライダーにマウスホバーした時にスライドを停止させるか
+    responsive: [
+      {
+        breakpoint: 770,
+        settings: {
+          slidesToShow: 3, // 画面幅750px以下でスライド3枚表示
+        }
+      }
+    ]
+  });
+});
+
+// スクロールして表示領域に入ったらclass付与
+$(function () {
+  $(".js-fadeUp").on("inview", function () {
+    $(this).addClass("is-inview");
+  });
+});
+
+</script>
+
+<script>
+$(function(){
+  $('.goodsslider').slick({
+    slidesToShow: 6, // 表示するスライドの数
+    swipe: true,
+    arrows: true, // 矢印非表示
+    responsive: [
+      {
+        breakpoint: 770,
+        settings: {
+          slidesToShow: 3, // 画面幅750px以下でスライド3枚表示
+        }
+      }
+    ]
+  });
+});
+
+$(function () {
+  $(".regular_3").slick({
+  autoplay:true,
+    infinite: true, // スライドのループを有効にするか
+    slidesToShow: 5, // 表示するスライド数を設定
+    slidesToScroll: 1 // スクロールするスライド数を設定
+  });
+});
+</script>
+
+<!----------------- フォント ----------------->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="top">
+
+<!----------------- 予約ボタン ----------------->
+<div class="reserve-button">
+    <a class="footer_animation" href="../ticket/index.html">
+        <img src="img/img-jp31.png" alt="チケット" width="274" height="123">
+    </a>
+</div>
+
+<!----------------- 予約ボタンSP ----------------->
+<div class="reserve-button-sp">
+    <a class="footer_animation" href="../ticket/index.html">
+        <img src="img/img-jp10.png" alt="チケット" width="203" height="95">
+    </a>
+</div>
+
+<!----------------- ヘッダー ----------------->
+<header>
+    <h1><a href="index.html"><img src="img/YCF.png" alt="代々木映画祭" width="65"></a></h1>
+    
+	<nav>
+        <ul>
+            <li><a href="line-up/index.html">Movies</a></li>
+            <li><a href="time_table/index.html">Time Table</a></li>
+            <li><a href="food/index.html">Foods</a></li>
+            <li><a href="goods/index.html">Goods</a></li>
+            <li><a href="access/index.html">Access</a></li>
+            <li><a href="contact/index.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div id="navArea">
+    <nav>
+        <ul>
+            <li><a href="line-up/index.html">Movies</a></li>
+            <li><a href="time_table/index.html">Time Table</a></li>
+            <li><a href="food/index.html">Foods</a></li>
+            <li><a href="goods/index.html">Goods</a></li>
+            <li><a href="access/index.html">Access</a></li>
+            <li><a href="contact/index.html">Contact</a></li>
+        </ul>
+    </nav>
+    <button class="toggle_btn" aria-label="メニュー" aria-expanded="false">
+        <span></span><span></span><span></span>
+    </button>
+    <div id="mask"></div>
+    </div>
+</header>
+<!--//100%の部分-->
+
+<!--コンテンツは1200px-->
+
+<div class="herobg">
+    <img src="img/hero_ycf.png" alt="代々木映画祭イメージ" width="100%">
+</div>
+
+<div class="herosp">
+    <img src="img/hero_sp.png" alt="代々木映画祭イメージ" width="100%">
+</div>
+
+<section class="lineup">
+
+<div class="movies">
+    <img src="img/img-jp36.png" alt="雲の郵便屋さん">
+    <img src="img/second-day.png" alt="セカンドデイ">
+    <img src="img/BEACON.png" alt="ベーコン">
+    <img src="img/STAR.png" alt="スター">
+    <img src="img/img-jp22.png" alt="スターの影">
+    <img src="img/img-jp1.png" alt="夏の最後の地図">
+    <img src="img/img-jp36.png" alt="雲の郵便屋さん">
+    <img src="img/second-day.png" alt="セカンドデイ">
+    <img src="img/BEACON.png" alt="ベーコン">
+    <img src="img/STAR.png" alt="スター">
+    <img src="img/img-jp22.png" alt="スターの影">
+    <img src="img/img-jp1.png" alt="夏の最後の地図">
+</div>
+
+<div class="btnsection">
+    <div class="btn">
+        <a href="line-up/index.html">
+            <h5>LINE UP</h5><p>上映作品一覧</p>
+        </a>
+    </div>
+    <div class="btn">
+        <a href="time_table/index.html">
+            <h5>TIME TABLE</h5><p>タイムテーブル</p>
+        </a>  
+    </div>
+</div>
+
+</section>
+
+
+
+<section class="about">
+    <div class="abouttext">
+        <h3>
+            食欲の<span class="orange">秋</span>。<br>
+        </h3>    
+        <img src="img/line1.png" alt="アンダーライン"><br>
+        <h3>
+        <span class="lavender">芸</span>術の秋。<br>
+        </h3>
+        <img src="img/line1.png" alt="アンダーライン"><br>
+        <h3>
+        映画<span class="green">祭</span>の秋。<br>
+        </h3>
+        <img src="img/line2.png" alt="アンダーライン"><br>
+        
+        <p>
+            夏の暑さが落ち着き、外で過ごすのが心地よくなる秋。<br>
+            代々木公園で映画を観て、おいしいフードやドリンクを楽しみ、音楽に耳を傾ける。<br>
+            映画館とはひと味違う開放的な空間で、さまざまなカルチャーに出会う2日間。<br>
+            この秋は、好きなものをまるごと楽しもう。
+        </p>
+    </div>
+    <div class="aboutimg">
+        <img src="img/About-bg.png" alt="映画祭イメージ">
+    </div>
+</section>
+
+
+
+
+<section class="foodanddrink">
+    <div class="foodtext">
+        <h4><span class="pink">F</span>OOD & <span class="green">D</span>RINK</h4>
+        <span class="foodp">
+            <p>映画のお供に、秋のごちそうを。<br>こだわりのフードやドリンクが勢ぞろい。<br>おいしいものを片手に、<br>映画も秋の夜も楽しもう。</p>
+        </span>
+        <div class="btn">
+            <a href="food/index.html">
+                <h5>VIEW MORE</h5><p>詳しく見る</p>
+            </a>
+        </div>
+    </div>
+    <div class="foodimg">
+    <div class="box js-fadeUp">
+                <img src="img/foodanddrink.png" alt="食べ物と飲み物">
+    </div>
+    </div>
+
+</div>
+
+</section>
+
+<section class="goods">
+    <h4><span class="lavender">O</span>FFICIAL <span class="orange">G</span>OODS</h4>
+    <span class="goodsp">
+        <p>YOYOGI CINEMA FESTIVAL オリジナルグッズが登場。<br>ここでしか出会えないアイテムを手に入れよう。</p>
+    </span>
+
+<div class="sliderArea">
+    <ul class="regular_3 slider">  
+        <li><img src="img/Goods-shortsleeve.png" alt="半袖Tシャツ"></li>
+        <li><img src="img/Goods-longsleeve.png" alt="長袖Tシャツ"></li>
+        <li><img src="img/Goods-cap.png" alt="キャップ"></li>
+        <li><img src="img/Goods-tote.png" alt="トートバッグ"></li>
+        <li><img src="img/Goods-socks.png" alt="ソックス"></li>
+        <li><img src="img/Goods-mug.png" alt="マグカップ"></li>
+        <li><img src="img/Goods-coozie.png" alt="クージー"></li>
+        <li><img src="img/Goods-pins.png" alt="ピンバッジ"></li>
+        <li><img src="img/Goods-keychain.png" alt="キーホルダー"></li>
+    </ul>
+</div>
+
+    <div class="btn">
+        <a href="goods/index.html">
+            <h5>VIEW MORE</h5><p>詳しく見る</p>
+        </a>
+    </div>
+</section>
+
+
+
+<section class="goods_sp">
+    <span class="amiten_sp"><img src="img/img-jp35.png"></span>
+
+    <div class="goodssp_nakami">
+        <h4><span class="orange">G</span>OODS</h4>
+        <span class="goodsp">
+            <p>YOYOGI CINEMA FESTIVAL オリジナルグッズが登場。<br>ここでしか出会えないアイテムを手に入れよう。</p>
+        </span>
+
+        <div class="btn_black">
+            <a href="goods/index.html">
+                <h5>VIEW MORE</h5><p>詳しく見る</p>
+            </a>
+        </div>
+        <img src="img/goods_sp.png">
+    </div>
+</section>
+
+
+
+<section class="sponsor">
+    <div class="whiteback">
+        <h4>SP<span class="orange">O</span>NS<span class="orange">O</span>R</h4>
+        <div class="sponsor-grid">
+            <div class="sponsorlabel">
+                <h6>協賛</h6>
+            </div>
+            <div class="sponsorlogo">
+                <img src="img/MIZUHO.png" alt="みずほフーズ">
+                <img src="img/img-jp19.png" alt="ひかり財団">
+                <img src="img/img-jp20.png" alt="ひので不動産">
+                <img src="img/img-jp21.png" alt="ゆうゆう">
+
+            </div>
+            <div class="blank">
+                <h6>.</h6>
+            </div>
+            <div class="sponsorlogo">
+                <img src="img/img-jp32.png" alt="山の珈琲">
+                <img src="img/VERDE.png" alt="ヴェルデ">
+                <img src="img/img-jp33.png" alt="東京都文化局">
+                <img src="img/KAZE.png" alt="カゼトラベル">
+            </div>
+             <div class="sponsorlabel">
+                <h6>主催</h6>
+            </div>
+            <div class="shusai">
+                <img src="img/YCF.png" alt="代々木映画祭">
+                <div><p>代々木映画祭実行委員会</p></div>
+            </div>        
+        </div>
+    </div>
+</section>
+
+<span class="sponsorpc">
+    <img src="img/img-jp34.png" alt="装飾" width="100%">
+</span>
+
+<section class="sponsorsp">
+    <div class="whiteback">
+        <h4>SPONSOR</h4>
+        <div class="sponsor-grid">
+            <div class="sponsorlabel">
+                <h6>協賛</h6>
+            </div>
+            <div class="sponsorlogo">
+                <img src="img/MIZUHO.png" alt="みずほフーズ">
+                <img src="img/img-jp19.png" alt="ひかり財団">
+                <img src="img/img-jp20.png" alt="ひので不動産">
+                <img src="img/img-jp21.png" alt="ゆうゆう">
+                <img src="img/img-jp32.png" alt="山の珈琲">
+                <img src="img/VERDE.png" alt="ヴェルデ">
+                <img src="img/img-jp33.png" alt="東京都文化局">
+                <img src="img/KAZE.png" alt="カゼトラベル">
+            </div>
+             <div class="sponsorlabel">
+                <h6>主催</h6>
+            </div>
+            <div class="shusai">
+                <img src="img/YCF.png" alt="代々木映画祭">
+                <div><p>代々木映画祭実行委員会</p></div>
+            </div>        
+        </div>
+    </div>
+</section>
+
+<!----------------- フッター ----------------->
+
+<footer>
+
+<nav>
+    <ul>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="line-up/index.html">Movies</a></div>
+            <span class="footerjp">作品情報</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="time_table/index.html">Time Table</a></div>
+            <span class="footerjp">タイムテーブル</span></div>
+        </li>        <li><div class="footerlist">
+            <div class="footerlink"><a href="food/index.html">Foods</a></div>
+            <span class="footerjp">出展者情報</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="goods/index.html">Goods</a></div>
+            <span class="footerjp">公式グッズ</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="access/index.html">Access</a></div>
+            <span class="footerjp">アクセス</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="contact/index.html">Contact</a></div>
+            <span class="footerjp">お問い合わせ</span></div>
+        </li>
+        <li><div class="footerlist">
+            <div class="footerlink"><a href="privacy_policy/index.html">Privacy Policy</a></div>
+            <span class="footerjp">プライバシーポリシー</span></div>
+        </li>        
+    </ul>
+</nav>
+
+<div class="footerlogo">
+    <img src="img/YCF.png" alt="代々木映画祭" width="80">
+</div>
+
+<div class="snsicon">
+    <a href="#"><img src="img/Instacon.png" alt="公式インスタグラム"height="25"></a>
+    <a href="#"><img src="img/Xicon.png" alt="公式エックス" height="25"></a>
+</div>
+
+<div class="copyright">
+    <p>@2026 Yoyogi Cinema Festival</p>
+</div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
