@@ -1,0 +1,259 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ABOUT | PICNIC PRESS</title>
+<link href="https://fonts.googleapis.com/css2?family=Candal&family=Lato&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="../css/reset.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+
+<!-- jQuery本体 -->
+<script src="../js/jquery-1.11.2.min.js"></script>
+
+<!--ready関数-->
+<script>
+$(function(){
+
+    $(".menu-button").on("click", function(){
+
+        $(".header").toggleClass("is-open");
+
+        var isOpen = $(".header").hasClass("is-open");
+
+        $(this).attr("aria-expanded", isOpen);
+
+        $(this).attr(
+            "aria-label",
+            isOpen ? "メニューを閉じる" : "メニューを開く"
+        );
+
+    });
+
+    // メニュー内のリンクを押したら閉じる
+    $(".header-nav a").on("click", function(){
+        $(".header").removeClass("is-open");
+        $(".menu-button").attr("aria-expanded", "false");
+        $(".menu-button").attr("aria-label", "メニューを開く");
+    });
+
+});
+</script>
+
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header-inner">
+
+        <a href="../index.html" class="header-logo">
+            <img src="../img/TOP/PP-jp36.png" alt="PICNIC PRESS">
+        </a>
+
+        <!-- ハンバーガーボタン -->
+        <button class="menu-button" type="button"
+                aria-label="メニューを開く"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="header-nav">
+            <ul>
+                <li><a href="../ABOUT/index.html">ABOUT</a></li>
+                <li><a href="../PRINT/index.html">PRINT</a></li>
+                <li><a href="../SERVICE/index.html">SERVICE</a></li>
+                <li><a href="../how-to-use/index.html">how-to-use</a></li>
+                <li><a href="../PRICE/index.html">PRICE</a></li>
+                <li><a href="../ACCESS/index.html">ACCESS</a></li>
+                <li>
+                    <a href="../RESERVE/index.html" class="nav-reserve">
+                        RESERVE <span>→</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+    
+
+<main class="about-page">
+
+    <!-- ABOUT HERO -->
+    <section class="about-hero">
+
+        <div class="about-hero-text">
+            <h1 class="about-title">ABOUT</h1>
+            <p class="about-catch">
+                リソグラフを、
+                もっと気軽に
+                楽しむ場所。
+            </p>
+        </div>
+
+       <div class="about-hero-image">
+    <img src="../img/ABOUT_TOP.png" alt="PICNIC PRESSのABOUTイメージ">
+</div>
+
+    </section>
+
+
+    <!-- ABOUT INTRODUCTION -->
+    <section class="about-intro">
+
+        <div class="about-intro-image">
+            <!-- 仮画像：スタジオ写真 -->
+            <img src="../img/ABOUT-jp27.png" alt="PICNIC PRESSのスタジオ">
+        </div>
+
+        <div class="about-intro-content">
+
+            <div class="about-description">
+
+                <p>
+                    PICNIC PRESSは、リソグラフの魅力をもっと多くの人に知ってもらいたい、
+                    そんな思いから生まれたセルフプリントスタジオです。
+                </p>
+
+                <p>
+                    紙やインクを選び、自分の手で印刷する。
+                    色の重なりや、思いがけない仕上がりを楽しむ。
+                </p>
+
+                <p>
+                    誰でも気軽に印刷に触れられる場所をつくりたい。
+                </p>
+
+                <p>
+                    ピクニックに出かけるような軽やかな気持ちで、
+                    自由にものづくりを楽しめる場所を目指しています。
+                </p>
+
+            </div>
+
+
+            <!-- PRINT LINK CARD -->
+           <a href="../PRINT/index.html" class="about-print-card">
+
+                <div class="about-print-card-text">
+                    <h2>RISOGRAPH PRINTING.</h2>
+                    <p>リソグラフの魅力</p>
+                </div>
+
+                <span class="about-print-button">
+                    PRINT <span>→</span>
+                </span>
+
+            </a>
+
+        </div>
+
+    </section>
+
+<!-- COMPANY -->
+<section class="about-company">
+
+    <h2>COMPANY</h2>
+    <p class="company-subtitle">会社概要</p>
+
+    <dl class="company-list">
+
+        <div class="company-row">
+            <dt>屋号</dt>
+            <dd>PICNIC PRESS（ピクニックプレス）</dd>
+        </div>
+
+        <div class="company-row">
+            <dt>運営者</dt>
+            <dd>PICNIC PRESS</dd>
+        </div>
+
+        <div class="company-row">
+            <dt>所在地</dt>
+            <dd>〒111-0051 東京都台東区蔵前5丁目7-2</dd>
+        </div>
+
+        <div class="company-row">
+            <dt>営業時間</dt>
+            <dd>11:00〜20:00　定休日木曜日</dd>
+        </div>
+
+        <div class="company-row">
+            <dt>事業内容</dt>
+            <dd>リソグラフ印刷スタジオの運営・セルフプリントサービス・印刷サポート・ワークショップの企画運営</dd>
+        </div>
+
+        <div class="company-row">
+            <dt>お問い合わせ</dt>
+            <dd><a href="mailto:picnic_press.jp@picnicpress.com">picnic_press.jp@picnicpress.com</a></dd>
+        </div>
+
+        <div class="company-row">
+            <dt>設立</dt>
+            <dd>2026年12月7日</dd>
+        </div>
+
+    </dl>
+
+</section>
+
+</main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+                <img src="../img/TOP/img-jp39.png"
+                     alt=""
+                     class="footer-character">
+
+                <a href="../index.html" class="footer-logo">
+                    <img src="../img/TOP/PICNIC-PRESS.png"
+                         alt="PICNIC PRESS">
+                </a>
+            </div>
+
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="../ABOUT/index.html">ABOUT</a></li>
+                    <li><a href="../PRINT/index.html">PRINT</a></li>
+                    <li><a href="../SERVICE/index.html">SERVICE</a></li>
+                    <li><a href="../how-to-use/index.html">how-to-use</a></li>
+                    <li><a href="../PRICE/index.html">PRICE</a></li>
+                    <li><a href="../ACCESS/index.html">ACCESS</a></li>
+                    <li><a href="../PRIVACY-POLICY/index.html">PRIVACY-POLICY</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-contact">
+                <a href="../RESERVE/index.html" class="footer-reserve">
+                    RESERVE　➜
+                </a>
+
+                <p>
+                    <a href="https://www.instagram.com/">
+                        <img src="../img/TOP/Instagram.png" alt="">
+                        @picnic_press.jp
+                    </a>
+                </p>
+
+                <p>
+                    <a href="mailto:picnic_press.jp@picnicpress.com">
+                        <img src="../img/TOP/Mail.png" alt="">
+                        picnic_press.jp@picnicpress.com
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+        <p class="copyright">© PICNIC PRESS 2026</p>
+    </footer>
+
+    </body>
+    
+</html>

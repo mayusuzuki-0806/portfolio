@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>SERVICE | PICNIC PRESS</title>
+<link href="https://fonts.googleapis.com/css2?family=Candal&family=Lato&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="../css/reset.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet">
+<script src="../js/jquery-1.11.2.min.js"></script>
+
+<script>
+$(function () {
+
+    // アコーディオン
+    $(".service-header").on("click", function () {
+
+        var content = $(this).next(".service-content");
+        var icon = $(this).find(".service-toggle-icon");
+
+        content.stop(true, true).slideToggle(300);
+
+        if ($(this).hasClass("is-open")) {
+            $(this).removeClass("is-open");
+            icon.text("＋");
+        } else {
+            $(this).addClass("is-open");
+            icon.text("−");
+        }
+
+    });
+
+});
+</script>
+
+</head>
+
+<body>
+
+
+<!--ready関数-->
+<script>
+$(function(){
+
+    $(".menu-button").on("click", function(){
+
+        $(".header").toggleClass("is-open");
+
+        var isOpen = $(".header").hasClass("is-open");
+
+        $(this).attr("aria-expanded", isOpen);
+
+        $(this).attr(
+            "aria-label",
+            isOpen ? "メニューを閉じる" : "メニューを開く"
+        );
+
+    });
+
+    // メニュー内のリンクを押したら閉じる
+    $(".header-nav a").on("click", function(){
+        $(".header").removeClass("is-open");
+        $(".menu-button").attr("aria-expanded", "false");
+        $(".menu-button").attr("aria-label", "メニューを開く");
+    });
+
+});
+</script>
+
+<header class="header">
+
+    <div class="header-inner">
+
+        <a href="../index.html" class="header-logo">
+            <img src="../img/TOP/PP-jp36.png" alt="PICNIC PRESS">
+        </a>
+
+        <!-- ハンバーガーボタン -->
+        <button class="menu-button" type="button"
+                aria-label="メニューを開く"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="header-nav">
+            <ul>
+                <li><a href="../ABOUT/index.html">ABOUT</a></li>
+                <li><a href="../PRINT/index.html">PRINT</a></li>
+                <li><a href="../SERVICE/index.html">SERVICE</a></li>
+                <li><a href="../how-to-use/index.html">how-to-use</a></li>
+                <li><a href="../PRICE/index.html">PRICE</a></li>
+                <li><a href="../ACCESS/index.html">ACCESS</a></li>
+                <li>
+                    <a href="../RESERVE/index.html" class="nav-reserve">
+                        RESERVE <span>→</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- MAIN -->
+<main class="service-page">
+
+    <!-- HERO -->
+    <section class="service-hero">
+
+        <div class="service-hero-text">
+            <h1>SERVICE</h1>
+            <p>
+                PICNIC PRESSでは、リソグラフを使ったさまざまな<br>
+                印刷体験を楽しめます。
+            </p>
+        </div>
+
+        <div class="service-hero-image">
+            
+            <img src="../img/SERVICE_TOP.png" alt="PICNIC PRESSのサービス">
+        </div>
+
+
+
+    </section>
+
+
+    <!-- SERVICE CONTENTS -->
+    <section class="service-accordion-list">
+
+
+        <!-- SELF PRINT -->
+        <article class="service-accordion">
+
+            <button type="button" class="service-header">
+
+                <span class="service-header-icon">
+                    <img src="../img/PICNIC-PRESS--5-jp20.png" alt="">
+                </span>
+
+                <span class="service-header-text">
+                    <strong>SELF PRINT</strong>
+                    <small>スタジオのリソグラフを使って、自分のデータを自分で印刷できます。</small>
+                </span>
+
+                <span class="service-toggle-icon">＋</span>
+
+            </button>
+
+            <div class="service-content">
+
+                <p class="service-description">
+                    PICNIC PRESSのセルフプリントでは、スタジオのリソグラフ印刷機を使って、
+                    自分だけのオリジナル作品を制作できます。<br>
+                    好きなインクや紙を選び、色の重なりや独特の風合いを楽しみながら印刷してみましょう。
+                </p>
+<div class="service-selfprint-gallery">
+
+    <div class="service-gallery-item">
+        <a href="../img/PICNIC-ZINE-1-jp18.png" data-lightbox="service-gallery" data-title="ZINE/小冊子">
+            <img src="../img/PICNIC-ZINE-1-jp18.png" alt="ZINE/小冊子">
+        </a>
+        <p>ZINE/小冊子</p>
+    </div>
+
+    <div class="service-gallery-item">
+        <a href="../img/1-jp10.png" data-lightbox="service-gallery" data-title="ポスター / アートプリント">
+            <img src="../img/1-jp10.png" alt="ポスター / アートプリント">
+        </a>
+        <p>ポスター / アートプリント</p>
+    </div>
+
+    <div class="service-gallery-item">
+        <a href="../img/1-jp14.png" data-lightbox="service-gallery" data-title="ポストカード">
+            <img src="../img/1-jp14.png" alt="ポストカード">
+        </a>
+        <p>ポストカード</p>
+    </div>
+
+    <div class="service-gallery-item">
+        <a href="../img/1-jp9.png" data-lightbox="service-gallery" data-title="フライヤー">
+            <img src="../img/1-jp9.png" alt="フライヤー">
+        </a>
+        <p>フライヤー</p>
+    </div>
+
+    <div class="service-gallery-item">
+        <a href="../img/flat-lay-1-jp26.png" data-lightbox="service-gallery" data-title="ペーパーグッズなど使い道は様々！">
+            <img src="../img/flat-lay-1-jp26.png" alt="ペーパーグッズ">
+        </a>
+        <p>ペーパーグッズなど使い道は様々！</p>
+    </div>
+
+</div>
+
+    <div class="service-content-links">
+
+                   <a href="../PRINT/index.html#ink" class="service-link-button">
+                        INK COLOR　<span>➜</span>
+                    </a>
+
+                   <a href="../PRINT/index.html#paper" class="service-link-button">
+                        PAPER　<span>➜</span>
+                    </a>
+
+                    <a href="../how-to-use/index.html" class="service-link-button">
+                        how-to-use　<span>➜</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- SUPPORT -->
+        <article class="service-accordion">
+
+            <button type="button" class="service-header">
+
+                <span class="service-header-icon">
+                    <img src="../img/1-jp19.png" alt="">
+                </span>
+
+                <span class="service-header-text">
+                    <strong>SUPPORT</strong>
+                    <small>はじめてでも安心のサポート</small>
+                </span>
+
+                <span class="service-toggle-icon">＋</span>
+
+            </button>
+
+            <div class="service-content">
+
+                <div class="service-support-inner">
+
+                    <div class="service-support-image">
+                        <img src="../img/1-1-jp13.png" alt="スタッフによる印刷サポート">
+                    </div>
+
+                    <div class="service-support-text">
+                        <p>
+                            「データのつくり方がわからない」「色の分け方がむずかしい」
+                            そんなときもご安心ください。<br>
+                            PICNIC PRESSでは、スタッフがデータの準備から印刷までサポートします。<br>
+                            リソグラフが初めての方も、お気軽にご相談ください。
+                        </p>
+
+                        <ul>
+                            <li>データ作成のご相談</li>
+                            <li>色分解・版分けのアドバイス</li>
+                            <li>印刷方法や紙選びのご相談</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- WORKSHOP -->
+        <article class="service-accordion">
+
+            <button type="button" class="service-header">
+
+                <span class="service-header-icon">
+                    <img src="../img/1-jp15.png" alt="">
+                </span>
+
+                <span class="service-header-text">
+                    <strong>WORKSHOP</strong>
+                    <small>みんなでつくる、プリントの時間。</small>
+                </span>
+
+                <span class="service-toggle-icon">＋</span>
+
+            </button>
+
+            <div class="service-content">
+
+                <div class="service-workshop-inner">
+
+                    <div class="service-workshop-image">
+                        <img src="../img/1-jp6.png" alt="ワークショップの様子">
+                    </div>
+
+                    <div class="service-workshop-text">
+
+                        <p>
+                            PICNIC PRESSでは、リソグラフを楽しむワークショップを定期的に開催しています。<br>
+                            開催日程やイベントの最新情報は、Instagramでお知らせしています。
+                            ぜひチェックしてみてください。
+                        </p>
+
+                       <a href="https://www.instagram.com/" class="service-link-button">
+                            INSTAGRAM　<span>➜</span>
+                        </a>
+
+                        <hr>
+
+                        <p>
+                            PICNIC PRESSでは、一緒にワークショップを企画・開催してくださる方も募集しています。<br>
+                            開催にご興味のある方は、メールフォームよりお気軽にお問い合わせください。
+                            内容やご希望をお聞きしながら一緒に楽しい企画をつくっていけたらと思います。
+                        </p>
+
+                       <a href="mailto:picnic_press.jp@picnicpress.com?subject=PICNIC%20PRESS%20お問い合わせ" class="service-link-button">
+    CONTACT　<span>➜</span>
+</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </section>
+
+</main>
+
+    
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+                <img src="../img/TOP/img-jp39.png"
+                     alt=""
+                     class="footer-character">
+
+                <a href="../index.html" class="footer-logo">
+                    <img src="../img/TOP/PICNIC-PRESS.png"
+                         alt="PICNIC PRESS">
+                </a>
+            </div>
+
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="../ABOUT/index.html">ABOUT</a></li>
+                    <li><a href="../PRINT/index.html">PRINT</a></li>
+                    <li><a href="../SERVICE/index.html">SERVICE</a></li>
+                    <li><a href="../how-to-use/index.html">how-to-use</a></li>
+                    <li><a href="../PRICE/index.html">PRICE</a></li>
+                    <li><a href="../ACCESS/index.html">ACCESS</a></li>
+                    <li><a href="../PRIVACY-POLICY/index.html">PRIVACY-POLICY</a></li>                </ul>
+            </nav>
+
+            <div class="footer-contact">
+                <a href="../RESERVE/index.html" class="footer-reserve">
+                    RESERVE　➜
+                </a>
+
+                <p>
+                    <a href="https://www.instagram.com/">
+                        <img src="../img/TOP/Instagram.png" alt="">
+                        @picnic_press.jp
+                    </a>
+                </p>
+
+                <p>
+                    <a href="mailto:picnic_press.jp@picnicpress.com">
+                        <img src="../img/TOP/Mail.png" alt="">
+                        picnic_press.jp@picnicpress.com
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+        <p class="copyright">© PICNIC PRESS 2026</p>
+    </footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+    
+    </body>
+    
+</html>
