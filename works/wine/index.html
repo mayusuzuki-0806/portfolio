@@ -1,0 +1,82 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clarté | SUZUKI MAYU</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="../../css/reset.css" rel="stylesheet">
+<link href="../../css/style.css" rel="stylesheet">
+<!--jQuery本体-->
+<script src="../../js/jquery-1.11.2.min.js"></script>
+
+<!--ready関数-->
+<script>
+$(function(){
+  $('.hamburger').on('click', function(){
+    $('.page-header-nav').toggleClass('open');
+    if ($('.page-header-nav').hasClass('open')) {
+      $(this).text('×');
+    } else {
+      $(this).text('☰');
+    }
+  });
+});
+</script>
+
+</head>
+
+<body>
+
+<header class="page-header">
+  <a class="page-header-logo" href="../../index.html">SUZUKI MAYU</a>
+  <nav class="page-header-nav">
+    <a class="nav-top" href="../../index.html">TOP</a>
+    <a href="../../about/index.html">ABOUT</a>
+    <a href="../../index.html#works">WORKS</a>
+  </nav>
+  <button class="hamburger" type="button">☰</button>
+</header>
+
+    <main class="work-page">
+<p class="section-label works-label">ワインのパッケージデザイン</p>
+<h1>Clarté</h1>
+<p class="work-concept">飲むためのワインから、飾りたくなるワインへ。</p>
+<p>制作時間：約9時間　担当：企画／コンセプト設計／デザイン／モックアップ制作</p>
+<div class="work-boards">
+  <img src="../../img/wine_1_portfolio.webp" alt="Clarté 1">
+  <img src="../../img/wine_2_portfolio.webp" alt="Clarté 2">
+  <img src="../../img/wine_3_portfolio.webp" alt="Clarté 3">
+  <img src="../../img/wine_4_portfolio.webp" alt="Clarté 4">
+  <img src="../../img/wine_5_portfolio.webp" alt="Clarté 5">
+  <img src="../../img/wine_6_portfolio.webp" alt="Clarté 6">
+  <img src="../../img/wine_7_portfolio.webp" alt="Clarté 7">
+  <img src="../../img/wine_8_portfolio.webp" alt="Clarté 8">
+
+</div>
+        <section class="all-works">
+            <h2>ALL WORKS</h2>
+            <a href="../picnic/">PICNIC PRESS</a>
+            <a href="../yoyogi/">YOYOGI CINEMA FESTIVAL</a>
+            <a href="../pd/">Pd.</a>
+            <a href="../chair/">Chair Shop</a>
+            <a href="../wine/">Clarté</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-nav">
+            <a href="../../index.html">TOP</a>
+            <a href="../../about/index.html">ABOUT</a>
+            <a href="../../index.html#works">WORKS</a>
+        </div>
+        <p>CONTACT</p>
+        <p class="footer-mail"><a href="mailto:mayu.suzuki0806@gmail.com">mayu.suzuki0806@gmail.com</a></p>
+        <p class="footer-copyright">© 2026 MAYU SUZUKI</p>
+    </div>
+</footer>
+
+</body>
+
+</html>
