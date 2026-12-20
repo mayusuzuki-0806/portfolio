@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>ACCESS | PICNIC PRESS</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Candal&family=Lato&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link href="../css/reset.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+
+<!--jQuery本体-->
+<script src="../js/jquery-1.11.2.min.js"></script>
+
+<!--ready関数-->
+<script>
+$(function(){
+
+    $(".menu-button").on("click", function(){
+
+        $(".header").toggleClass("is-open");
+
+        var isOpen = $(".header").hasClass("is-open");
+
+        $(this).attr("aria-expanded", isOpen);
+
+        $(this).attr(
+            "aria-label",
+            isOpen ? "メニューを閉じる" : "メニューを開く"
+        );
+
+    });
+
+    // メニュー内のリンクを押したら閉じる
+    $(".header-nav a").on("click", function(){
+        $(".header").removeClass("is-open");
+        $(".menu-button").attr("aria-expanded", "false");
+        $(".menu-button").attr("aria-label", "メニューを開く");
+    });
+
+});
+</script>
+
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header-inner">
+
+        <a href="../index.html" class="header-logo">
+            <img src="../img/TOP/PP-jp36.png" alt="PICNIC PRESS">
+        </a>
+
+        <!-- ハンバーガーボタン -->
+        <button class="menu-button" type="button"
+                aria-label="メニューを開く"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="header-nav">
+            <ul>
+                <li><a href="../ABOUT/index.html">ABOUT</a></li>
+                <li><a href="../PRINT/index.html">PRINT</a></li>
+                <li><a href="../SERVICE/index.html">SERVICE</a></li>
+                <li><a href="../how-to-use/index.html">how-to-use</a></li>
+                <li><a href="../PRICE/index.html">PRICE</a></li>
+                <li><a href="../ACCESS/index.html">ACCESS</a></li>
+                <li>
+                    <a href="../RESERVE/index.html" class="nav-reserve">
+                        RESERVE <span>→</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<!-- MAIN -->
+<main class="access-page">
+
+    <!-- HERO -->
+    <section class="access-hero">
+
+        <div class="access-hero-text">
+            <h1>ACCESS</h1>
+            <p>スタジオへのアクセスをご案内します。</p>
+        </div>
+
+        <div class="access-hero-image">
+            <img src="../img/ACCESS_TOP.png" alt="PICNIC PRESSのスタジオ外観">
+        </div>
+
+    </section>
+
+
+    <!-- INFORMATION -->
+    <section class="access-information">
+
+        <!-- ADDRESS -->
+        <div class="access-information-item">
+            <h2>ADDRESS</h2>
+            <p>
+                〒111-0051<br>
+                東京都台東区蔵前5丁目7-2
+            </p>
+        </div>
+
+
+        <!-- OPENING HOURS -->
+        <div class="access-information-item">
+            <h2>OPENING HOURS</h2>
+            <p>
+                11:00-20:00<br>
+                木曜定休<br>
+                ※臨時休業、イベント情報やNEWSはInstagramでお知らせします。
+            </p>
+        </div>
+
+
+        <!-- ACCESS -->
+        <div class="access-information-item">
+            <h2>ACCESS</h2>
+            <p>
+                都営浅草線「蔵前駅」より徒歩約5分<br>
+                都営大江戸線「蔵前駅」より徒歩約7分
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- MAP -->
+    <section class="access-map">
+
+        <div class="access-map-header">
+
+            <div class="access-map-icon">
+                <img src="../img/PICNIC-PRESS--1-jp24.png" alt="">
+            </div>
+
+            <h2>MAP</h2>
+
+        </div>
+
+
+        <div class="access-map-frame">
+
+            <!-- Google Maps 埋め込み -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.937170833149!2d139.78863881744385!3d35.70316369999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188eb7a9076017%3A0x665cd92a5ef4a745!2z6JS15YmN6aeF!5e0!3m2!1sja!2sjp!4v1796362487170!5m2!1sja!2sjp" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+                <img src="../img/TOP/img-jp39.png"
+                     alt=""
+                     class="footer-character">
+
+                <a href="../index.html" class="footer-logo">
+                    <img src="../img/TOP/PICNIC-PRESS.png"
+                         alt="PICNIC PRESS">
+                </a>
+            </div>
+
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="../ABOUT/index.html">ABOUT</a></li>
+                    <li><a href="../PRINT/index.html">PRINT</a></li>
+                    <li><a href="../SERVICE/index.html">SERVICE</a></li>
+                    <li><a href="../how-to-use/index.html">how-to-use</a></li>
+                    <li><a href="../PRICE/index.html">PRICE</a></li>
+                    <li><a href="../ACCESS/index.html">ACCESS</a></li>
+                    <li><a href="../PRIVACY-POLICY/index.html">PRIVACY-POLICY</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-contact">
+                <a href="../RESERVE/index.html" class="footer-reserve">
+                    RESERVE　➜
+                </a>
+
+                <p>
+                    <a href="https://www.instagram.com/">
+                        <img src="../img/TOP/Instagram.png" alt="">
+                        @picnic_press.jp
+                    </a>
+                </p>
+
+                <p>
+                    <a href="mailto:picnic_press.jp@picnicpress.com">
+                        <img src="../img/TOP/Mail.png" alt="">
+                        picnic_press.jp@picnicpress.com
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+        <p class="copyright">© PICNIC PRESS 2026</p>
+    </footer>
+
+    </body>
+    
+</html>

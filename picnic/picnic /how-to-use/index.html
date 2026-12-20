@@ -1,0 +1,489 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>how-to-use | PICNIC PRESS</title>
+<link href="https://fonts.googleapis.com/css2?family=Candal&family=Lato&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="../css/reset.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+<!--jQuery本体-->
+<script src="../js/jquery-1.11.2.min.js"></script>
+
+<!--ready関数-->
+<script>
+$(function(){
+
+    $(".menu-button").on("click", function(){
+
+        $(".header").toggleClass("is-open");
+
+        var isOpen = $(".header").hasClass("is-open");
+
+        $(this).attr("aria-expanded", isOpen);
+
+        $(this).attr(
+            "aria-label",
+            isOpen ? "メニューを閉じる" : "メニューを開く"
+        );
+
+    });
+
+    // メニュー内のリンクを押したら閉じる
+    $(".header-nav a").on("click", function(){
+        $(".header").removeClass("is-open");
+        $(".menu-button").attr("aria-expanded", "false");
+        $(".menu-button").attr("aria-label", "メニューを開く");
+    });
+
+});
+</script>
+
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header-inner">
+
+        <a href="../index.html" class="header-logo">
+            <img src="../img/TOP/PP-jp36.png" alt="PICNIC PRESS">
+        </a>
+
+        <!-- ハンバーガーボタン -->
+        <button class="menu-button" type="button"
+                aria-label="メニューを開く"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="header-nav">
+            <ul>
+                <li><a href="../ABOUT/index.html">ABOUT</a></li>
+                <li><a href="../PRINT/index.html">PRINT</a></li>
+                <li><a href="../SERVICE/index.html">SERVICE</a></li>
+                <li><a href="../how-to-use/index.html">how-to-use</a></li>
+                <li><a href="../PRICE/index.html">PRICE</a></li>
+                <li><a href="../ACCESS/index.html">ACCESS</a></li>
+                <li>
+                    <a href="../RESERVE/index.html" class="nav-reserve">
+                        RESERVE <span>→</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+  <script>
+    $(function () {
+
+        // DATA PREPARATION・NOTES・FAQのアコーディオン
+        $(".howto-accordion-header").on("click", function () {
+
+            var content = $(this).next(".howto-accordion-content");
+            var icon = $(this).find(".howto-toggle-icon");
+
+            content.stop(true, true).slideToggle(300);
+
+            if ($(this).hasClass("is-open")) {
+                $(this).removeClass("is-open");
+                icon.text("＋");
+            } else {
+                $(this).addClass("is-open");
+                icon.text("−");
+            }
+
+        });
+
+
+        // FAQの質問ごとのアコーディオン
+        $(".howto-faq-question").on("click", function () {
+
+            var answer = $(this).next(".howto-faq-answer");
+            var icon = $(this).find(".howto-faq-icon");
+
+            answer.stop(true, true).slideToggle(250);
+
+            if ($(this).hasClass("is-open")) {
+                $(this).removeClass("is-open");
+                icon.text("＋");
+            } else {
+                $(this).addClass("is-open");
+                icon.text("−");
+            }
+
+        });
+
+    });
+    </script>
+
+
+<!-- MAIN -->
+<main class="howto-page">
+
+
+    <!-- HERO -->
+    <section class="howto-hero">
+
+        <div class="howto-hero-text">
+            <h1>how-to-use</h1>
+
+            <p>
+                データの準備から印刷まで。<br>
+                PICNIC PRESSでのご利用方法をご紹介します。
+            </p>
+        </div>
+
+        <div class="howto-hero-image">
+            <img src="../img/HOWTO_TOP.png" alt="PICNIC PRESSの印刷スタジオ">
+        </div>
+
+    </section>
+
+
+    <!-- PRINT FLOW -->
+    <section class="howto-flow">
+
+        <h2>PRINT FLOW</h2>
+        <p class="howto-section-subtitle">ご利用のながれ</p>
+
+        <div class="howto-flow-image">
+    <img src="../img/img-jp28.png" alt="PICNIC PRESSのご利用の流れ">
+</div>
+
+            
+
+       
+
+    </section>
+
+
+
+    <!-- DATA PREPARATION -->
+    <section class="howto-accordion">
+
+        <button type="button" class="howto-accordion-header">
+
+            <span class="howto-header-icon">
+                <img src="../img/PICNIC-PRESS--1-jp24.png" alt="">
+            </span>
+
+            <span class="howto-header-text">
+                <strong>DATA PREPARATION</strong>
+                <small>データの準備について</small>
+            </span>
+
+            <span class="howto-toggle-icon">＋</span>
+
+        </button>
+
+
+        <div class="howto-accordion-content">
+
+            <div class="howto-data-text">
+
+                <p>
+                    印刷するデータは、あらかじめご自身で作成・準備をお願いします。
+                </p>
+
+                <ul>
+                    <li>入稿形式：PDF/AI/PSD/手描き原稿など。</li>
+                    <li>カラーの分け方：分版（1色ごとのデータ）各色の濃淡はグレースケールで表現します。</li>
+                    <li>サイズ設定：印刷したい仕上がりサイズ。</li>
+                    <li>詳しい作り方はデータガイドをご確認ください。</li>
+                </ul>
+
+                <a href="#" class="howto-link-button">
+                    DATA GUIDE <span>→</span>
+                </a>
+
+            </div>
+
+
+            <!-- DATA PREPARATION IMAGE -->
+            <div class="howto-data-image">
+
+                <img src="../img/img-jp29.png" alt="データの色分解のイメージ">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- NOTES -->
+    <section class="howto-accordion">
+
+        <button type="button" class="howto-accordion-header">
+
+            <span class="howto-header-icon">
+                <img src="../img/PICNIC-PRESS--5-jp20.png" alt="">
+            </span>
+
+            <span class="howto-header-text">
+                <strong>NOTES</strong>
+                <small>ご利用前の注意事項</small>
+            </span>
+
+            <span class="howto-toggle-icon">＋</span>
+
+        </button>
+
+
+        <div class="howto-accordion-content">
+
+            <div class="howto-notes-text">
+
+                <p>
+                    リソグラフ印刷は、一般的なデジタル印刷とは異なる特徴があります。
+                    実際に楽しく制作を楽しんでいただくために、以下のポイントをご確認ください。
+                </p>
+
+                <div class="howto-note-item">
+                    <strong>01　色の仕上がりについて</strong>
+                    <p>
+                        画面上の色と実際の印刷物では異なります。
+                        インクの重なりや紙の種類によっても仕上がりが変わります。
+                    </p>
+                </div>
+
+                <div class="howto-note-item">
+                    <strong>02　版ズレについて</strong>
+                    <p>
+                        印刷の工程上、色と色の位置がわずかにずれることがあります。
+                        リソグラフならではの風合いとしてお楽しみください。
+                    </p>
+                </div>
+
+                <div class="howto-note-item">
+                    <strong>03　インクの特性について</strong>
+                    <p>
+                        印刷直後はインクが完全に乾いていない場合があります。
+                        印刷物をこすったり、重ねたりする際はご注意ください。
+                    </p>
+                </div>
+
+                <div class="howto-note-item">
+                    <strong>04　データの準備について</strong>
+                    <p>
+                        印刷前にサイズや色分けをご確認ください。
+                        不明な点はスタッフまでお気軽にご相談ください。
+                    </p>
+                </div>
+
+                <div class="howto-note-item">
+                    <strong>05　用紙について</strong>
+                    <p>
+                        紙の種類や厚さによって印刷の仕上がりが異なります。
+                        使用したい用紙がある場合は事前にご相談ください。
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FAQ -->
+    <section class="howto-accordion">
+
+        <button type="button" class="howto-accordion-header">
+
+            <span class="howto-header-icon">
+                <img src="../img/PICNIC-PRESS--4-jp21.png" alt="">
+            </span>
+
+            <span class="howto-header-text">
+                <strong>FAQ</strong>
+                <small>よくあるご質問</small>
+            </span>
+
+            <span class="howto-toggle-icon">＋</span>
+
+        </button>
+
+
+        <div class="howto-accordion-content">
+
+            <div class="howto-faq-list">
+
+
+                <!-- FAQ 1 -->
+                <div class="howto-faq-item">
+
+                    <button type="button" class="howto-faq-question">
+                        <span>
+                            Q. リソグラフ印刷が初めてでも利用できますか？
+                        </span>
+                        <span class="howto-faq-icon">＋</span>
+                    </button>
+
+                    <div class="howto-faq-answer">
+                        <p>
+                            A. もちろんです！初めての方にも安心してご利用いただけるよう、スタッフがサポートします。
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ 2 -->
+                <div class="howto-faq-item">
+
+                    <button type="button" class="howto-faq-question">
+                        <span>
+                            Q. 予約なしでも利用できますか？
+                        </span>
+                        <span class="howto-faq-icon">＋</span>
+                    </button>
+
+                    <div class="howto-faq-answer">
+                        <p>
+                            A. セルフプリントは事前予約制です。ご利用希望日時をお決めのうえ、RESERVEページからご予約ください。
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ 3 -->
+                <div class="howto-faq-item">
+
+                    <button type="button" class="howto-faq-question">
+                        <span>
+                            Q. 1回の予約でどのくらい印刷できますか？
+                        </span>
+                        <span class="howto-faq-icon">＋</span>
+                    </button>
+
+                    <div class="howto-faq-answer">
+                        <p>
+                            A. 印刷する枚数や色数、制作内容によって異なります。詳しくはご予約時にご相談ください。
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ 4 -->
+                <div class="howto-faq-item">
+
+                    <button type="button" class="howto-faq-question">
+                        <span>
+                            Q. 印刷にかかる時間はどのくらいですか？
+                        </span>
+                        <span class="howto-faq-icon">＋</span>
+                    </button>
+
+                    <div class="howto-faq-answer">
+                        <p>
+                            A. 制作内容や印刷枚数によって異なります。時間に余裕をもってご予約ください。
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ 5 -->
+                <div class="howto-faq-item">
+
+                    <button type="button" class="howto-faq-question">
+                        <span>
+                            Q. 支払い方法は何がありますか？
+                        </span>
+                        <span class="howto-faq-icon">＋</span>
+                    </button>
+
+                    <div class="howto-faq-answer">
+                        <p>
+                            A. お支払い方法については、PRICEページをご確認ください。
+                        </p>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <p class="howto-faq-contact-text">
+                その他ご不明な点はお気軽にお問い合わせください。
+            </p>
+
+            <a href="mailto:picnic_press.jp@picnicpress.com" class="howto-link-button">
+                CONTACT <span>→</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+                <img src="../img/TOP/img-jp39.png"
+                     alt=""
+                     class="footer-character">
+
+                <a href="../index.html" class="footer-logo">
+                    <img src="../img/TOP/PICNIC-PRESS.png"
+                         alt="PICNIC PRESS">
+                </a>
+            </div>
+
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="../ABOUT/index.html">ABOUT</a></li>
+                    <li><a href="../PRINT/index.html">PRINT</a></li>
+                    <li><a href="../SERVICE/index.html">SERVICE</a></li>
+                    <li><a href="../how-to-use/index.html">how-to-use</a></li>
+                    <li><a href="../PRICE/index.html">PRICE</a></li>
+                    <li><a href="../ACCESS/index.html">ACCESS</a></li>
+                    <li><a href="../PRIVACY-POLICY/index.html">PRIVACY-POLICY</a></li>
+                </ul>
+                </nav>
+
+            <div class="footer-contact">
+                <a href="../RESERVE/index.html" class="footer-reserve">
+                    RESERVE　➜
+                </a>
+
+                <p>
+                    <a href="https://www.instagram.com/">
+                        <img src="../img/TOP/Instagram.png" alt="">
+                        @picnic_press.jp
+                    </a>
+                </p>
+
+                <p>
+                    <a href="mailto:picnic_press.jp@picnicpress.com">
+                        <img src="../img/TOP/Mail.png" alt="">
+                        picnic_press.jp@picnicpress.com
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+        <p class="copyright">© PICNIC PRESS 2026</p>
+    </footer>
+
+    </body>
+    
+</html>

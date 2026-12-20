@@ -1,0 +1,585 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>RESERVE | PICNIC PRESS</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Candal&family=Lato&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link href="../css/reset.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+
+    <!-- jQuery -->
+    <script src="../js/jquery-1.11.2.min.js"></script>
+
+    <script>
+    $(function () {
+
+        /* =========================
+           HAMBURGER MENU
+        ========================= */
+
+        $(".menu-button").on("click", function () {
+
+            $(".header").toggleClass("is-open");
+
+            var isOpen = $(".header").hasClass("is-open");
+
+            $(this).attr("aria-expanded", isOpen);
+            $(this).attr(
+                "aria-label",
+                isOpen ? "メニューを閉じる" : "メニューを開く"
+            );
+        });
+
+        /* メニュー内のリンクを押したら閉じる */
+        $(".header-nav a").on("click", function () {
+            $(".header").removeClass("is-open");
+            $(".menu-button").attr("aria-expanded", "false");
+            $(".menu-button").attr("aria-label", "メニューを開く");
+        });
+
+
+        /* =========================
+           CALENDAR
+        ========================= */
+
+        var today = new Date();
+        today.setHours(0, 0, 0, 0);
+
+        var displayDate = new Date(
+            today.getFullYear(),
+            today.getMonth(),
+            1
+        );
+
+        var selectedDate = null;
+
+        function renderCalendar() {
+
+            var year = displayDate.getFullYear();
+            var month = displayDate.getMonth();
+
+            var firstDay = new Date(year, month, 1).getDay();
+            var lastDate = new Date(year, month + 1, 0).getDate();
+
+            $("#calendar-month").text(
+                year + "年 " + (month + 1) + "月"
+            );
+
+            $("#calendar-days").empty();
+
+            for (var i = 0; i < firstDay; i++) {
+                $("#calendar-days").append(
+                    '<span class="calendar-empty"></span>'
+                );
+            }
+
+            for (var day = 1; day <= lastDate; day++) {
+
+                var date = new Date(year, month, day);
+                var dayOfWeek = date.getDay();
+
+                var isThursday = dayOfWeek === 4;
+
+                var dateKey =
+                    year + "-" +
+                    ("0" + (month + 1)).slice(-2) + "-" +
+                    ("0" + day).slice(-2);
+
+                var isPast = date < today;
+
+                var isSelected =
+                    selectedDate === dateKey;
+
+                var className = "calendar-day";
+
+                if (isThursday) {
+                    className += " is-closed";
+                }
+
+                if (isPast) {
+                    className += " is-past";
+                }
+
+                if (isSelected) {
+                    className += " is-selected";
+                }
+
+                var button = $("<button>", {
+                    type: "button",
+                    class: className,
+                    text: day,
+                    "data-date": dateKey
+                });
+
+                if (isThursday || isPast) {
+                    button.prop("disabled", true);
+                }
+
+                $("#calendar-days").append(button);
+            }
+        }
+
+
+        /* 前月 */
+        $("#calendar-prev").on("click", function () {
+
+            displayDate.setMonth(
+                displayDate.getMonth() - 1
+            );
+
+            renderCalendar();
+        });
+
+
+        /* 翌月 */
+        $("#calendar-next").on("click", function () {
+
+            displayDate.setMonth(
+                displayDate.getMonth() + 1
+            );
+
+            renderCalendar();
+        });
+
+
+        /* 日付選択 */
+        $("#calendar-days").on(
+            "click",
+            ".calendar-day:not(:disabled)",
+            function () {
+
+                selectedDate = $(this).data("date");
+
+                var parts = selectedDate.split("-");
+
+                var formattedDate =
+                    parts[0] + "年" +
+                    Number(parts[1]) + "月" +
+                    Number(parts[2]) + "日";
+
+                $("#reserve-date").val(formattedDate);
+
+                renderCalendar();
+            }
+        );
+
+
+        /* =========================
+           RESERVATION CONFIRMATION
+        ========================= */
+
+        $("#reserve-submit").on("click", function () {
+
+            var date = $("#reserve-date").val();
+            var time = $("#reserve-time").val();
+
+            if (!date) {
+                alert("予約する日付を選択してください。");
+                return;
+            }
+
+            if (!time) {
+                alert("予約する時間を選択してください。");
+                return;
+            }
+
+            $("#confirm-date").text(date);
+            $("#confirm-time").text(time);
+
+            $("#reserve-confirm").fadeIn(200);
+        });
+
+
+        /* 確認画面を閉じる */
+        $("#confirm-close, #confirm-back").on(
+            "click",
+            function () {
+                $("#reserve-confirm").fadeOut(200);
+            }
+        );
+
+
+        /* 仮予約の確認 */
+        $("#confirm-demo").on("click", function () {
+
+            $("#reserve-confirm").fadeOut(200);
+
+            $("#reserve-message")
+                .stop(true, true)
+                .slideDown(200);
+
+            $("html, body").animate({
+                scrollTop: $("#reserve-message").offset().top - 100
+            }, 300);
+        });
+
+
+        /* 初期表示 */
+        renderCalendar();
+
+    });
+    </script>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+
+    <div class="header-inner">
+
+        <a href="../index.html" class="header-logo">
+            <img src="../img/TOP/PP-jp36.png" alt="PICNIC PRESS">
+        </a>
+
+        <!-- ハンバーガーボタン -->
+        <button class="menu-button" type="button"
+                aria-label="メニューを開く"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="header-nav">
+            <ul>
+                <li><a href="../ABOUT/index.html">ABOUT</a></li>
+                <li><a href="../PRINT/index.html">PRINT</a></li>
+                <li><a href="../SERVICE/index.html">SERVICE</a></li>
+                <li><a href="../how-to-use/index.html">how-to-use</a></li>
+                <li><a href="../PRICE/index.html">PRICE</a></li>
+                <li><a href="../ACCESS/index.html">ACCESS</a></li>
+                <li>
+                    <a href="../RESERVE/index.html" class="nav-reserve">
+                        RESERVE <span>→</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- MAIN -->
+<main class="reserve-page">
+
+
+    <!-- HERO -->
+    <section class="reserve-hero">
+
+        <div class="reserve-hero-text">
+            <h1>RESERVE</h1>
+
+            <p>
+                スタジオのご予約はこちらから。<br>
+                ご利用には事前予約が必要です。
+            </p>
+        </div>
+
+        <div class="reserve-hero-image">
+            <img src="../img/RESERVATION_TOP.png" alt="PICNIC PRESSの予約案内">
+        </div>
+
+    </section>
+
+
+    <!-- RESERVATION FLOW -->
+    <section class="reserve-flow">
+
+        <h2>RESERVATION</h2>
+        <p class="reserve-subtitle">ご利用のながれ</p>
+
+        <div class="reserve-flow-box">
+
+            <div class="reserve-flow-item">
+
+                <div class="reserve-flow-icon">
+                    <img src="../img/PC-3-jp25.png" alt="">
+                </div>
+
+                <div class="reserve-flow-text">
+                    <strong>ご予約</strong>
+                    <p>
+                        カレンダーからご希望<br>
+                        の日時を選択
+                    </p>
+                </div>
+
+            </div>
+
+
+            <span class="reserve-flow-arrow">▶</span>
+
+
+            <div class="reserve-flow-item">
+
+                <div class="reserve-flow-icon">
+                    <img src="../img/1-jp16.png" alt="">
+                </div>
+
+                <div class="reserve-flow-text">
+                    <strong>お支払い</strong>
+                    <p>現地でお支払い</p>
+                </div>
+
+            </div>
+
+
+            <span class="reserve-flow-arrow">▶</span>
+
+
+            <div class="reserve-flow-item">
+
+                <div class="reserve-flow-icon">
+                    <img src="../img/2-jp7.png" alt="">
+                </div>
+
+                <div class="reserve-flow-text">
+                    <strong>ご利用</strong>
+                    <p>
+                        ご予約の時間までに<br>
+                        スタジオにお越しください。
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CALENDAR -->
+    <section class="reserve-calendar-section">
+
+        <h2>CALENDAR</h2>
+        <p class="reserve-subtitle">予約カレンダー</p>
+
+        <div class="reserve-calendar-layout">
+
+
+            <!-- CALENDAR BOX -->
+            <div class="calendar-box">
+
+                <div class="calendar-navigation">
+
+                    <button type="button" id="calendar-prev">
+                        ‹
+                    </button>
+
+                    <strong id="calendar-month"></strong>
+
+                    <button type="button" id="calendar-next">
+                        ›
+                    </button>
+
+                </div>
+
+
+                <div class="calendar-weekdays">
+                    <span>Su</span>
+                    <span>Mo</span>
+                    <span>Tu</span>
+                    <span>We</span>
+                    <span>Th</span>
+                    <span>Fr</span>
+                    <span>Sa</span>
+                </div>
+
+
+                <div id="calendar-days" class="calendar-days">
+                </div>
+
+
+                <p class="calendar-closed-note">
+                    ※木曜日は定休日です。
+                </p>
+
+            </div>
+
+
+            <!-- RESERVATION FORM -->
+            <div class="reserve-form-box">
+
+                <h3>ご希望の日時を選択してください。</h3>
+
+                <div class="reserve-form-group">
+
+                    <label for="reserve-date">日付</label>
+
+                    <input
+                        type="text"
+                        id="reserve-date"
+                        placeholder="カレンダーから日付を選択"
+                        readonly
+                    >
+
+                </div>
+
+
+                <div class="reserve-form-group">
+
+                    <label for="reserve-time">時間</label>
+
+                    <select id="reserve-time">
+
+                        <option value="">時間を選択してください</option>
+                        <option value="11:00">11:00</option>
+                        <option value="13:00">13:00</option>
+                        <option value="15:00">15:00</option>
+                        <option value="17:00">17:00</option>
+
+                    </select>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    id="reserve-submit"
+                    class="reserve-submit-button"
+                >
+                    予約に進む <span>→</span>
+                </button>
+</button>
+
+<img class="reserve-mascot" src="../img/PICNIC-PRESS--2-jp23.png" alt="マスコットキャラ">
+
+</div>
+</div>
+
+
+        <!-- DEMO MESSAGE -->
+        <div id="reserve-message" class="reserve-message">
+            <h3>ご予約内容の確認デモ</h3>
+            <p>
+                これは仮の予約フォームです。<br>
+                実際の予約は完了していません。
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- NOTES -->
+    <section class="reserve-notes">
+
+        <h2>NOTES</h2>
+        <p class="reserve-subtitle">ご予約にあたって</p>
+
+        <ul>
+            <li>ご利用は事前予約制です。</li>
+            <li>1枠につき1〜4時間までご予約いただけます。</li>
+            <li>ご利用の前に、初回の方は30分程度のレクチャーが必要です。（無料）</li>
+            <li>ご予約の変更・キャンセルは、前日までにご連絡ください。</li>
+            <li>木曜日は定休日です。</li>
+        </ul>
+
+    </section>
+
+
+    <!-- CONFIRMATION MODAL -->
+    <div id="reserve-confirm" class="reserve-confirm">
+
+        <div class="reserve-confirm-content">
+
+            <h2>RESERVATION</h2>
+            <p>以下の内容でよろしいですか？</p>
+
+            <div class="reserve-confirm-detail">
+                <p>日付：<strong id="confirm-date"></strong></p>
+                <p>時間：<strong id="confirm-time"></strong></p>
+            </div>
+
+            <p class="reserve-confirm-caution">
+                ※これは仮の予約フォームです。<br>
+                この操作で予約は確定しません。
+            </p>
+
+            <div class="reserve-confirm-buttons">
+
+                <button type="button" id="confirm-back">
+                    戻る
+                </button>
+
+                <button type="button" id="confirm-demo">
+                    確認する
+                </button>
+
+            </div>
+
+            <button type="button" id="confirm-close">
+                閉じる
+            </button>
+
+        </div>
+
+    </div>
+
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-inner">
+
+        <div class="footer-brand">
+            <img src="../img/TOP/img-jp39.png"
+                 alt=""
+                 class="footer-character">
+
+            <a href="../index.html" class="footer-logo">
+                <img src="../img/TOP/PICNIC-PRESS.png"
+                     alt="PICNIC PRESS">
+            </a>
+        </div>
+
+        <nav class="footer-nav">
+            <ul>
+                <li><a href="../ABOUT/index.html">ABOUT</a></li>
+                <li><a href="../PRINT/index.html">PRINT</a></li>
+                <li><a href="../SERVICE/index.html">SERVICE</a></li>
+                <li><a href="../how-to-use/index.html">how-to-use</a></li>
+                <li><a href="../PRICE/index.html">PRICE</a></li>
+                <li><a href="../ACCESS/index.html">ACCESS</a></li>
+                <li><a href="../PRIVACY-POLICY/index.html">PRIVACY-POLICY</a></li>
+            </ul>
+        </nav>
+
+        <div class="footer-contact">
+            <a href="../RESERVE/index.html" class="footer-reserve">
+                RESERVE　<span>➜</span>
+            </a>
+
+            <p>
+                <a href="https://www.instagram.com/">
+                    <img src="../img/TOP/Instagram.png" alt="">
+                    @picnic_press.jp
+                </a>
+            </p>
+
+            <p>
+                <a href="mailto:picnic_press.jp@picnicpress.com">
+                    <img src="../img/TOP/Mail.png" alt="">
+                    picnic_press.jp@picnicpress.com
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+    <p class="copyright">© PICNIC PRESS 2026</p>
+</footer>
+
+
+</body>
+</html>
