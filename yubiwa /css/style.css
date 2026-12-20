@@ -1,0 +1,2107 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* ページ全体 */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #EEF1F3;
+    color: #303536;
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-weight: normal;
+}
+
+
+/* 一番外側 */
+.oya {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0;
+    padding-bottom: 50px;
+}
+
+/* ヘッダー */
+header {
+    margin: 0;
+    padding: 30px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* ロゴ */
+.logo img {
+    width: 50px;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    display: block;
+}
+
+
+/* ナビゲーション */
+nav {
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    margin-left: 25px;
+}
+
+nav img {
+    width: 90px;
+    height: 20px;
+    display: block;
+    object-fit: contain;
+}
+
+/* メインビジュアル */
+.main-visual {
+    display: flex;
+    align-items: center;
+    width: 1200px;
+    margin: 0;
+    padding: 40px 0;
+}
+
+
+/* 左側 */
+.main-text {
+    width: 40%;
+    margin: 0;
+    padding: 40px 0 0;
+}
+
+
+/* 大見出し */
+.main-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    line-height: 0.95;
+    color: #303536;
+    margin: 0 0 40px;
+    padding: 0;
+}
+
+
+/* 中見出し */
+.main-copy {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0 0 35px;
+    padding: 0;
+}
+
+/* VIEW MORE */
+.main-text a img {
+    width: 80px;
+    height: auto;
+    display: block;
+    margin: 60px 0 0 0;
+}
+
+/* 右側 */
+.main-image {
+    width: 60%;
+    margin: 0;
+    padding: 0;
+    text-align: right;
+}
+
+/* メイン画像 */
+.main-image img {
+    width: 75%;
+    height: auto;
+    display: inline-block;
+}
+
+/* COLLECTION */
+.collection {
+    width: 1200px;
+    margin: 120px 0 0 0;
+    padding: 100px 0;
+}
+
+/* 見出し */
+.collection-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 32px;
+    color: #303536;
+    margin: 0 0 50px;
+    padding: 0;
+    text-align: center;
+}
+
+/* 商品4つ */
+.collection-list {
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    padding: 0;
+}
+
+.collection-list div {
+    width: 21%;
+    margin: 0;
+    padding: 0;
+}
+
+/* 商品画像 */
+.collection-list img {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    display: block;
+}
+
+/* 商品名・価格 */
+.collection-list p {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #303536;
+    margin: 0px 0 0;
+    padding: 0;
+}
+
+/* VIEW MORE */
+.collection-more-top {
+    display: block;
+    width: 50px;
+    margin: -40px auto 0;
+    padding: 0;
+}
+
+.collection-more-top img {
+    width: 160%;
+     height: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+/* PAIR RINGS */
+
+.pair-rings {
+    width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    padding: 30px 0 100px;
+}
+
+.pair-left {
+    width: 31%;
+    margin: 0;
+    padding: 0;
+}
+
+.pair-center {
+    width: 31%;
+    margin: 0;
+    padding: 80px 0 0;
+    text-align: center;
+}
+
+.pair-right {
+    width: 31%;
+    margin: 0;
+    padding: 0;
+}
+
+.pair-left img,
+.pair-right img {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    display: block;
+}
+
+/* MADE FOR TWO */
+
+.pair-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 1;
+    color: #303536;
+    margin: 0 0 25px;
+    padding: 0;
+    text-align: center;
+}
+
+.pair-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 1;
+    color: #303536;
+    margin: 0 0 25px;
+    padding: 0;
+    text-align: center;
+}
+
+/* 円グラフィック */
+
+.pair-graphic {
+    width: 80%;
+    margin: 0 auto;
+    display: block;
+}
+
+/* VIEW MORE */
+
+.pair-center a {
+    display: block;
+}
+
+.pair-center a img {
+    width: 80px;
+    margin: 60px auto 0;
+    display: block;
+}
+/* WHY PALLADIUM */
+
+.why-palladium {
+    width: 1200px;
+    margin: 0;
+    padding: 100px 0;
+}
+
+
+/* WHY PALLADIUMのタイトル */
+
+.why-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 32px;
+    color: #303536;
+    margin: 0 0 70px;
+    padding: 0;
+    text-align: center;
+}
+
+
+/* 4つの項目全体 */
+
+.why-list {
+    width: 1100px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    padding: 0;
+}
+
+
+/* 1つずつの項目 */
+
+.why-item {
+    width: 25%;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+
+/* 数字 */
+
+.why-item .why-number {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 1;
+    color: #303536;
+    margin: 0 0 10px;
+    padding: 0;
+}
+
+
+/* 英語の見出し */
+
+.why-item .why-name {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 1.2;
+    color: #303536;
+    margin: 0 0 12px;
+    padding: 0;
+}
+
+
+/* 説明文 */
+
+.why-item .why-text {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* VIEW MORE */
+
+.why-more {
+    display: block;
+    width: 80px;
+    margin: 60px auto 0;
+    padding: 0;
+}
+
+.why-more img {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+/* JOURNAL */
+
+.journal {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 100px 0;
+}
+
+/* JOURNALの写真 */
+
+.journal-image {
+    width: 70%;
+    margin: 0;
+    padding: 0;
+}
+
+.journal-image img {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    display: block;
+}
+
+
+/* JOURNALの文字 */
+
+.journal-text {
+    width: 30%;
+    margin: 0;
+    padding: 0 0 0 80px;
+}
+
+
+/* JOURNALの見出し */
+
+.journal-text .journal-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 32px;
+    color: #303536;
+    margin: 0 0 30px;
+    padding: 0;
+}
+
+/* JOURNALの説明文 */
+
+.journal-text p {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0 0 30px;
+    padding: 0;
+}
+
+/* JOURNALのVIEW MORE */
+
+.journal-text a {
+    display: block;
+}
+
+.journal-text a img {
+    width: 80px;
+    margin: 30px 0 0;
+    display: block;
+}
+/* SHOP */
+
+.shop {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 100px 0;
+}
+
+
+/* SHOPの文字 */
+
+.shop-text {
+    width: 35%;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* SHOPの見出し */
+
+.shop-text .shop-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 32px;
+    color: #303536;
+    margin: 0 0 30px;
+    padding: 0;
+}
+
+/* SHOPの説明文 */
+
+.shop-text p {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0 0 30px;
+    padding: 0;
+}
+
+/* SHOPのVIEW MORE */
+
+.shop-text a {
+    display: block;
+}
+
+.shop-text a img {
+    width: 80px;
+    margin: 30px 0 0;
+    display: block;
+}
+
+/* SHOPの写真 */
+
+.shop-image {
+    width: 65%;
+    margin: 0;
+    padding: 0;
+}
+
+.shop-image img {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    display: block;
+}
+
+/* RESERVATION */
+
+.reservation {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 150px 0 120px;
+}
+
+
+/* RESERVATIONの文字 */
+
+.reservation-text {
+    width: 55%;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* RESERVATIONの見出し */
+
+.reservation-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 32px;
+    color: #303536;
+    margin: 0 0 30px;
+    padding: 0;
+}
+
+
+/* RESERVATIONの説明文 */
+
+.reservation-copy {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+     margin: 20px 0 0 0px;
+    padding: 0;
+    
+}
+
+
+/* RESERVATIONボタン */
+
+.reservation-text a {
+    display: block;
+}
+
+.reservation-text a img {
+    width: 300px;
+    margin: 50px 0 0;
+    display: block;
+}
+
+
+/* RESERVATIONの右側画像 */
+
+.reservation-img {
+    width: 45%;
+    margin: 0;
+    padding: 0;
+}
+
+.reservation-img img {
+    width: 70%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    display: block;
+}
+
+.rotate__cont{
+    position: relative;
+    width: 400px;
+    height: 400px;
+    margin:0 auto 30px;
+}
+.rotate__inner-txt{
+    position: absolute;
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 40px;
+    color: #303536;;
+    right: 105px;
+    bottom: 85px;
+    text-align: center;
+    z-index: 1;/* 読み上げ機能などに反応するように円より上に配置するため */
+}
+.rotate__float{
+    animation: rotate 12s infinite linear;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotate {
+  animation: rotate 12s infinite linear;
+}
+
+
+/*  FOOTER */
+
+footer {
+    width: 100%;
+    background-color: #607B87;
+    color: #303536;
+    margin: 0;
+    padding: 50px 0 25px;
+}
+
+
+/* FOOTERの中身 */
+
+.footer-inner {
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+/* FOOTERの4列 */
+
+.footer-logo,
+.footer-nav,
+.footer-info,
+.footer-sns {
+    width: 25%;
+    box-sizing: border-box;
+    padding: 0 20px;
+}
+
+
+/* FOOTERのロゴ */
+
+.footer-logo {
+    margin: 0;
+}
+
+.footer-logo p:first-child {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 40px;
+    color: #303536;
+    margin: 0 0 25px;
+    padding: 0;
+}
+
+.footer-logo p:last-child {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
+
+
+/*  FOOTERのナビゲーション */
+
+.footer-nav {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-nav a {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #303536;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* FOOTERの会社情報*/
+
+.footer-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-info a {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #303536;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+/*   FOOTERのSNS */
+
+.footer-sns {
+    margin: 0;
+     flex-direction: column;
+     text-decoration: none;
+    
+}
+
+.footer-sns p {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #303536;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+/*   FOOTERのコピーライト*/
+
+.copyright {
+    width: 100%;
+    text-align: center;
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 12px;
+    color: #303536;
+    margin: 60px 0 0;
+    padding: 0;
+}
+
+
+/*========================ABOUT========================*/
+
+/* ABOUT メイン */
+.about-main {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 120px 0 100px;
+}
+
+/* 左側のテキスト */
+.about-main-text {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ABOUT Pd. */
+.about-main-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    line-height: 1;
+    color: #303536;
+    margin: 0 0 20px;
+    padding: 0;
+}
+
+/* メインコピー */
+.about-main-copy {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0 0 40px;
+    padding: 0;
+}
+
+/* 小さい説明文 */
+.about-main-text-small {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
+
+/* 右側の画像 */
+.about-main-graphic {
+    width: 55%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.about-main-graphic img {
+    width: 70%;
+    height: auto;
+    display: inline-block;
+}
+
+
+
+/*  OUR PHILOSOPHY */
+
+.about-philosophy {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 100px 0;
+}
+
+/* 見出し */
+.about-philosophy-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 30px;
+    line-height: 1;
+    color: #303536;
+    margin: 0 0 25px;
+    padding: 0;
+}
+
+/* コピー */
+.about-philosophy-copy {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #303536;
+    margin: 0 0 25px;
+    padding: 0;
+}
+
+/* 説明文 */
+.about-philosophy-text {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0 0 40px;
+    padding: 0;
+}
+
+/* 横長画像 */
+.about-philosophy img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/*01〜04 */
+/* 各項目 */
+
+.about-item {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 100px 0;
+}
+
+/* 左右の画像 */
+.about-item-image {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+}
+
+.about-item-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* テキスト側 */
+.about-item-text {
+    width: 35%;
+    margin: 0;
+    padding: 0;
+}
+
+/* 本文 */
+.about-item-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0 0 30px;
+    padding: 0;
+}
+
+/* 01 MATERIAL などの見出し */
+.about-item-text .about-item-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 1;
+    color: #303536;
+    margin: 0 0 25px;
+    padding: 0;
+}
+
+/* WHY PALLADIUM / VIEW PAIR RINGS */
+.about-item-text a {
+    display: block;
+    margin: 40px 0 0;
+    padding: 0;
+}
+
+.about-item-text a img {
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    display: block;
+}
+
+
+/*========================PALLADIUM========================*/
+
+/* PALLADIUM メイン */
+.palladium-main {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 120px 0 100px;
+}
+
+/* 左側のテキスト */
+.palladium-main-text {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+}
+
+/* WHY PALLADIUM */
+.palladium-main-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    line-height: 1;
+    color: #303536;
+    margin: 0 0 20px;
+    padding: 0;
+}
+
+/* メインコピー */
+.palladium-main-copy {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0 0 40px;
+    padding: 0;
+}
+
+/* 説明文 */
+.palladium-main-text-small {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
+
+/* 右側の画像 */
+.palladium-main-graphic {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.palladium-main-graphic img {
+    width: 75%;
+    height: auto;
+    display: inline-block;
+}
+
+
+/*========================
+  01-04
+========================*/
+
+/* 各項目 */
+.palladium-item {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 100px 0;
+}
+
+/* 左画像 */
+.palladium-item-image {
+    width: %;
+    margin:0  250px 0 0;
+    padding: 0;
+}
+
+.palladium-item-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* 右テキスト */
+.palladium-item-text {
+    width: 40%;
+    margin: 0;
+    padding: 0;
+}
+
+/* 01 RARE METALなど */
+/* 本文 */
+
+.palladium-item-text .palladium-item-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 1;
+    color: #303536;
+    margin: 0 0 25px;
+    padding: 0;
+}
+
+/*========================COLLECTION========================*/
+
+/* COLLECTION メイン */
+.collection-main {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 120px 0 100px;
+}
+
+.collection-main-text {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+}
+
+.collection-main-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    line-height: 1;
+    color: #303536;
+   margin: -150px 0 0 0;
+    padding: 0;
+}
+
+.collection-main-copy {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 20px 0 0 0;
+    padding: 0;
+}
+
+.collection-main-text-small {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 50px 0 0 0;
+    padding: 0;
+}
+
+.collection-main-graphic {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.collection-main-graphic img {
+    width: 75%;
+    height: auto;
+    display: inline-block;
+}
+
+
+/* PAIR RINGS */
+.collection-pair {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: -200px 0 0 0;
+    padding: 60px 0 100px;
+}
+
+.collection-pair-text {
+    width: 20%;
+    margin: 0;
+    padding: 0;
+}
+
+
+.collection-pair-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 1;
+    color: #303536;
+    margin: 0 0 25px;
+    padding: 0;
+}
+
+
+.collection-pair-text p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
+
+.collection-pair-image {
+    width: 8%;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+
+.collection-pair-image a {
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+.collection-pair-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+     padding: 0 0 0 -0px;
+}
+
+
+
+/* CATEGORY */
+.collection-category {
+    width: 1200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 100px 0 70px;
+}
+
+.collection-category img {
+    /* width: 80px; */
+    height: auto;
+    margin: 0 20px;
+    padding: 0;
+    display: block;
+}
+
+/* COLLECTION LIST */
+.collection-list {
+    width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0 0 100px;
+  
+}
+
+.collection-item {
+    width: 33.333%;
+    flex: 0 0 33.333%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0 80px;
+    height: 300px;
+}
+
+
+.collection-item > img {
+    width: 90%;
+    height: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+.collection-item-name {
+    display: block;
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 1;
+    color: #303536;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+.collection-item-price {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 16px;
+    line-height: 1;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* VIEW MORE */
+.collection-more {
+    display: block;
+    width: 100px;
+    margin: -100px auto 140px;
+    padding: 0;
+}
+
+.collection-more img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/*========================PAIR========================*/
+
+
+/* PAIR メイン */
+.pair-main {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 120px 0 100px;
+}
+
+.pair-main-text {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+}
+
+.pair-main-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    line-height: 1;
+    color: #303536;
+   margin: -150px 0 0 0;
+    padding: 0;
+}
+
+.pair-main-copy {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 20px 0 0 0;
+    padding: 0;
+}
+
+.pair-main-text-small {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 50px 0 0 0;
+    padding: 0;
+}
+
+.pair-main-graphic {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.pair-main-graphic img {
+    width: 75%;
+    height: auto;
+    display: inline-block;
+}
+
+
+/* SINGLE RINGS */
+.pair-single {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: -200px 0 0 0;
+    padding: 60px 0 100px;
+}
+
+.pair-single-text {
+    width: 20%;
+    margin: 0;
+    padding: 0;
+}
+
+
+.pair-single-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 1;
+    color: #303536;
+    margin: 0 0 25px;
+    padding: 0;
+}
+
+
+.pair-single-text p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
+
+.pair-single-image {
+    width: 8%;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+
+.pair-single-image a {
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+.pair-single-image img {
+    width: 70%;
+    height: auto;
+    margin: 0 0 0 -30px;
+    display: block;
+}
+
+
+/* CATEGORY */
+.pair-category {
+    width: 1200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 100px 0 70px;
+}
+
+.pair-category img {
+    /* width: 80px; */
+    height: auto;
+    margin: 0 20px;
+    padding: 0;
+    display: block;
+}
+
+/* PAIR LIST */
+.pair-list {
+    width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0 0 100px;
+}
+
+.pair-item {
+    width: 33.333%;
+    flex: 0 0 33.333%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0 80px;
+    height: 300px;
+}
+
+
+.pair-item > img {
+    width: 90%;
+    height: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+.pair-item-name {
+    display: block;
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 1;
+    color: #303536;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    }
+
+
+.pair-item-price {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 13px;
+    line-height: 1;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* VIEW MORE */
+.pair-more {
+    display: block;
+    width: 100px;
+    margin: -100px auto 140px;
+    padding: 0;
+}
+
+.pair-more img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+ /*========================JOURNAL========================*/
+
+/* JOURNAL メイン */
+.journal-main {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 120px 0 100px;
+}
+
+.journal-main-text {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+}
+
+.journal-main-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    line-height: 1;
+    color: #303536;
+    margin: -150px 0 0 0;
+    padding: 0;
+}
+
+.journal-main-copy {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 20px 0 0 0;
+    padding: 0;
+}
+
+.journal-main-text-small {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 50px 0 0 0;
+    padding: 0;
+}
+
+.journal-main-graphic {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.journal-main-graphic img {
+    width: 75%;
+    height: auto;
+    display: inline-block;
+}
+
+
+/* CATEGORY */
+.journal-category {
+    width: 1200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 100px 0 70px;
+}
+
+.journal-category img {
+    width: auto;
+    height: auto;
+    margin: 0 20px;
+    padding: 0;
+    display: block;
+}
+
+/* JOURNAL LIST */
+.journal-list {
+    width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0 0 100px;
+}
+
+.journal-item {
+    width: 33.333%;
+    flex: 0 0 33.333%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0 40px 100px;
+}
+
+.journal-item a {
+    display: block;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+.journal-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+.journal-item-category {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 16px;
+    line-height: 1;
+    color: #303536;
+    margin: 10px 0 0 0;
+    padding: 0;
+}
+
+
+.journal-item-title {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #303536;
+    margin: 5px 0 0 0;
+    padding: 0;
+}
+
+.journal-item-date {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-size: 13px;
+    line-height: 1;
+    color: #303536;
+    margin: 5px 0 0 0;
+    padding: 0;
+}
+
+
+/* VIEW MORE */
+.journal-more {
+    display: block;
+    width: 100px;
+    margin: -100px auto 140px;
+    padding: 0;
+}
+
+.journal-more img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/*========================SHOP========================*/
+
+/* SHOP メイン */
+.shop-main {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 120px 0 100px;
+}
+
+.shop-main-text {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+}
+
+.shop-main-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    line-height: 1;
+    color: #303536;
+    margin: -150px 0 0 0;
+    padding: 0;
+}
+
+.shop-main-copy {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 20px 0 0 0;
+    padding: 0;
+}
+
+.shop-main-text-small {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 50px 0 0 0;
+    padding: 0;
+}
+
+.shop-main-graphic {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.shop-main-graphic img {
+    width: 75%;
+    height: auto;
+    display: inline-block;
+}
+
+
+/* ACCESS */
+.shop-access {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 40px 0 100px;
+}
+
+.shop-access-text {
+    width: 30%;
+    margin: 0;
+    padding: 0;
+}
+
+.shop-access-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 1;
+    color: #303536;
+    margin: 0 0 25px;
+    padding: 0;
+}
+
+.shop-access-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0 0 15px;
+    padding: 0;
+}
+
+.shop-access-map {
+    width: 25%;
+    margin: 0 0 0 -100;
+    padding: 0;
+    text-align: center;
+}
+
+.shop-access-map img {
+    width: 80%;
+    height: auto;
+     margin: 0  20 40 -100;
+    display: inline-block;
+}
+
+.shop-access-image {
+    width: 35%;
+    margin: 0;
+    padding: 30px;
+    text-align: right;
+}
+
+.shop-access-image img {
+    width: 90%;
+    height: auto;
+    display: inline-block;
+}
+
+
+/* STOCKISTS */
+.shop-stockists {
+    width: 1200px;
+    margin: 0 00px ;
+    padding: 50px 0 120px;
+}
+
+.shop-stockists-title {
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+}
+
+.shop-stockists-title-text {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 1;
+    color: #303536;
+    margin: 0 0 25px;
+    padding: 0;
+}
+
+.shop-stockists-title p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0 0 30px;
+    padding: 0;
+}
+
+
+.shop-stockists-list {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+}
+
+.shop-stockists-item {
+    width: 50%;
+    display: flex;
+    margin: 0;
+    padding: 0 0 40px;
+}
+
+.shop-stockists-name {
+    width: 35%;
+    margin: 0;
+    padding: 0;
+}
+
+.shop-stockists-address {
+    width: 65%;
+    margin: 0;
+    padding: 0;
+}
+
+.shop-stockists-name p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
+
+.shop-stockists-address p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
+/*========================RESERVATION========================*/
+
+/* RESERVATION メイン */
+.reservation-main {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 120px 0 100px;
+}
+
+.reservation-main-text {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+}
+
+.reservation-main-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    line-height: 1;
+    color: #303536;
+    margin: -150px 0 0 0;
+    padding: 0;
+}
+
+.reservation-main-copy {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 20px 0 0 0;
+    padding: 0;
+}
+
+.reservation-main-text-small {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 50px 0 0 0;
+    padding: 0;
+}
+
+.reservation-main-graphic {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.reservation-main-graphic img {
+    width: 75%;
+    height: auto;
+    display: inline-block;
+}
+
+
+/* RESERVATION FORM */
+.reservation-form {
+    width: 800px;
+    margin: 0 auto;
+    padding: 0 0 140px;
+}
+
+.reservation-form-title {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0 0 30px;
+    padding: 0;
+}
+
+
+/* FORM ITEM */
+.reservation-form-item {
+    width: 100%;
+    display: flex;
+    margin: 0 0 20px;
+    padding: 0;
+}
+
+.reservation-form-label {
+    width: 160px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
+
+.reservation-form-item input {
+    width: 500px;
+    height: 30px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0 10px;
+    border: 1px solid #AEB5B8;
+    background-color: #EEF1F3;
+}
+
+
+/* TEXTAREA */
+.reservation-form-item textarea {
+    width: 500px;
+    height: 80px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 10px;
+    border: 1px solid #AEB5B8;
+    background-color: #EEF1F3;
+}
+
+
+/* CHECK */
+.reservation-form-check {
+    display: flex;
+    margin: 0 0 10px 160px;
+    padding: 0;
+}
+
+.reservation-form-check input {
+    margin: 0 5px 0 0;
+    padding: 0;
+}
+
+.reservation-form-check p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* BUTTON */
+.reservation-form-button {
+    width: 150px;
+    height: 40px;
+    margin: 10px 0 0 160px;
+    padding: 0;
+    border: none;
+    background-color: #607B87;
+    color: #EEF1F3;
+    font-size: 13px;
+}
+
+/*========================PRIVACY========================*/
+
+/* PRIVACY メイン */
+
+.privacy-main {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 120px 0 100px;
+}
+
+.privacy-main-text {
+    width: 50%;
+    margin: 0 0 0 0px;
+    padding: 0px ;
+}
+
+.privacy-main-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    line-height: 1;
+    color: #303536;
+    margin: 0 0 10px;
+    padding: 0px;
+}
+
+.privacy-main-copy {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
+
+.privacy-main-graphic {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.privacy-main-graphic img {
+    width: 75%;
+    height: auto;
+    display: inline-block;
+}
+
+
+/* PRIVACY CONTENT */
+
+.privacy-content {
+    width: 1000px;
+    margin: 0 ;
+    padding: 0 0 120px;
+}
+
+.privacy-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0 0 25px;
+    padding: 0;
+}
+
+.privacy-content h2 {
+    font-family: "Noto Sans CJK JP", sans-serif;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0px 0 10px;
+    padding: 0;
+}
+
+/*========================COMPANY========================*/
+
+/* COMPANY メイン */
+
+.company-main {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 120px 0 100px;
+}
+
+.company-main-text {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+}
+
+/* COMPANY */
+
+.company-main-title {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    line-height: 1;
+    color: #303536;
+    margin: -150px 0 0 0;
+    padding: 0;
+}
+
+/* 会社概要 */
+
+.company-main-subtitle {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 5px 0 0 0;
+    padding: 0;
+}
+
+/* 説明文 */
+
+.company-main-copy {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 50px 0 0 0;
+    padding: 0;
+}
+
+
+/* 右側のメイングラフィック */
+
+.company-main-graphic {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.company-main-graphic img {
+    width: 75%;
+    height: auto;
+    display: inline-block;
+}
+
+
+/* COMPANY INFO */
+
+.company-info {
+    width: 1200px;
+    margin: 0;
+    padding: 0 0 120px;
+}
+
+.company-info-item {
+    width: 600px;
+    display: flex;
+    margin: 0 0 15px 0;
+    padding: 0;
+}
+
+.company-info-name {
+    width: 120px;
+    margin: 0;
+    padding: 0;
+}
+
+.company-info-text {
+    width: 480px;
+    margin: 0;
+    padding: 0;
+}
+
+.company-info-name p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
+
+.company-info-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #303536;
+    margin: 0;
+    padding: 0;
+}
