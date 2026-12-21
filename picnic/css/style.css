@@ -1058,7 +1058,7 @@ p {
     }
 
     .footer-brand{
-        width: 45%;
+        width: 100%;
     }
 
     .footer-logo{
@@ -1066,7 +1066,7 @@ p {
     }
 
     .footer-nav{
-        width: 45%;
+        width: 100%;
     }
 
     .footer-contact{
@@ -1904,6 +1904,7 @@ grid-template-columns: 1fr;
     text-align: left;
 
     transition: background-color .3s;
+    color: #111111;
 }
 
 .service-header:hover {
@@ -2409,6 +2410,7 @@ grid-template-columns: 1fr;
     text-align: left;
 
     transition: background-color .3s;
+    color: #111111;
 }
 
 .howto-accordion-header:hover {
@@ -2569,6 +2571,7 @@ grid-template-columns: 1fr;
 
     font-size: 9pt;
     font-weight: 700;
+    color: #111111;
 }
 
 .howto-faq-icon {
@@ -2842,7 +2845,7 @@ grid-template-columns: 1fr;
     border: 1px solid #000;
     border-radius: 25px;
     font-family: "Lato", sans-serif;
-    font-size: 9pt;
+    font-size: 11pt;
     font-weight: bold;
     text-align: center;
 }
@@ -2981,7 +2984,13 @@ grid-template-columns: 1fr;
     }
 
     .paper-list table {
-        min-width: 450px;
+        min-width: 0;
+        font-size: 9pt;
+    }
+
+    .paper-list th,
+    .paper-list td {
+        padding: 8px 6px;
     }
 
     .option-item {
@@ -4165,8 +4174,19 @@ grid-template-columns: 1fr;
 
 /* スマホでは1列に戻す */
 @media screen and (max-width: 768px) {
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-nav {
+        width: 100%;
+        margin: 24px 0 28px;
+    }
+
     .footer-nav ul {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 24px;
         justify-items: start;
         justify-content: start;
         text-align: left;
