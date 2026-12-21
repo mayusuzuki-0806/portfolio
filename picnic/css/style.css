@@ -4,6 +4,7 @@
 
 /*----------------------- 全体設定 -----------------------*/
 body {
+    overflow-x: hidden;
     background-color: #e5e5e5;
     color: #000000;
     margin: 0;
@@ -85,7 +86,7 @@ p {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 200px;
+    gap: 40px;
 }
 
 .header-logo{
@@ -561,7 +562,7 @@ p {
     font-weight: bold;
 }
 
-.-subtitle {
+.reserve-subtitle {
     font-family: "Lato", "Noto Sans JP", sans-serif;
     font-size: 11pt;
     font-weight: 700;
@@ -636,7 +637,7 @@ p {
     flex-direction: column;
     align-items: flex-start;
     gap: 12px;
-    transform: translateX(40px);
+    transform: none;
 }
 
 .footer-contact p a {
@@ -705,7 +706,7 @@ p {
 
 /*----------------------- 🔷🔷🔷SP全体設定🔷🔷🔷 -----------------------*/
 
-@media(max-width<=770px) {
+@media (max-width: 770px) {
 
     body{
         overflow-x: hidden;
@@ -750,7 +751,7 @@ p {
     }
 
     .mainvisual-text h1{
-        ont-size: 30pt;
+        font-size: 30pt;
         margin-bottom: 12px;
     }
 
@@ -1033,17 +1034,22 @@ p {
     }
 
     .reserve-banner-text{
-        padding: 20px 10px;
-    }
+    width: 70%;
+    left: 4%;
+    padding: 0;
+}
 
-    .reserve-banner-text h2{
-        font-size: 30pt;
-    }
 
-    .reserve-banner-text p{
-        font-size: 8pt;
-        padding: 5px 8px;
-    }
+.reserve-banner-text h2{
+    font-size: 22pt;
+    margin-bottom: 6px;
+}
+
+.reserve-banner-text p{
+    padding: 5px 8px;
+    font-size: 7pt;
+    white-space: normal;
+}
 
     .footer-inner{
         width: 90%;
@@ -3671,7 +3677,8 @@ grid-template-columns: 1fr;
 
 .reserve-confirm-content {
     position: relative;
-    width: 450px;
+    width: 90%;
+    max-width: 450px;
     max-width: 100%;
     padding: 30px;
     box-sizing: border-box;
@@ -4150,7 +4157,7 @@ grid-template-columns: 1fr;
 .footer-nav ul {
     display: grid;
     grid-template-columns: repeat(2, max-content);
-    column-gap: 150px;
+    column-gap: 40px;
     row-gap: 15px;
     justify-content: end;
     justify-items: start;
@@ -4455,14 +4462,22 @@ main .mainvisual .mainvisual-text h1 {
 }
 
 @media screen and (max-width: 768px) {
+    .top-reserve .reserve-banner .reserve-banner-text {
+        width: 70%;
+        left: 4%;
+        padding: 0;
+    }
+
     .top-reserve .reserve-banner .reserve-banner-text h2 {
-        font-size: 30pt;
+        font-size: 22pt;
+        margin-bottom: 6px;
     }
 
     .top-reserve .reserve-banner .reserve-banner-text p {
-        font-size: 8pt;
-        padding: 8px 14px;
+        font-size: 7pt;
+        padding: 5px 8px;
         gap: 8px;
+        white-space: normal;
     }
 }
 
@@ -4538,8 +4553,4 @@ main .mainvisual .mainvisual-text h1 {
 
 .top-about-text{
     order: 2;
-}
-
-
-
 }
