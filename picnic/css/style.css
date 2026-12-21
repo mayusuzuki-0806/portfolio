@@ -3829,25 +3829,29 @@ grid-template-columns: 1fr;
     }
 
     .reserve-hero {
-        flex-direction: column;
-        align-items: flex-start;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
         margin-bottom: 35px;
+        padding-left: 6%;
+        padding-right: 4%;
     }
 
     .reserve-hero-text {
-        flex: auto;
+        width: 55%;
+        flex-shrink: 0;
     }
 
     .reserve-hero-text h1 {
-        font-size: 30pt;
+        font-size: 24pt;
     }
 
     .reserve-hero-text p {
-        font-size: 11pt;
+        font-size: 9pt;
     }
 
     .reserve-hero-image {
-        width: 100%;
+        width: 45%;
     }
 
     .reserve-page h2 {
@@ -4483,6 +4487,10 @@ main .mainvisual .mainvisual-text h1 {
 }
 
 @media screen and (max-width: 768px) {
+    .reserve-hero-text h1 {
+        font-size: 24pt !important;
+    }
+
     .reserve-banner {
         min-height: 180px;
     }
