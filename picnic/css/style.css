@@ -1516,7 +1516,7 @@ width: 100%;
 /* INK COLOR */
 
 .print-ink {
-    width: 80%;
+    width: 100%;
     margin: 0 auto 150px;
     height: auto;
 }
@@ -1530,7 +1530,7 @@ width: 100%;
 
 /* PAPER */
 .print-paper {
-    width: 80%;
+    width: 100%;
     margin: 0 auto 150px;
     height: auto;
 }
@@ -4095,6 +4095,7 @@ grid-template-columns: 1fr;
         border-radius: 50%;
         background-color: #f04b32;
         cursor: pointer;
+        position: relative;
         z-index: 20;
     }
 
@@ -4573,4 +4574,8 @@ main .mainvisual .mainvisual-text h1 {
 
 .top-about-text{
     order: 2;
+}
+
+
+
 }
