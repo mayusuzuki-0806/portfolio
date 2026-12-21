@@ -855,7 +855,7 @@ background-color: #fbf9d5;
 
 .about-image {
   display: block;
-  width: 100%;
+  width: 85%;
   height: auto;
   margin: 0 auto;
 }
@@ -872,7 +872,7 @@ background-color: #fbf9d5;
   text-align: right;
 }
 
-.about-image, .profile-top{
+.about-image, .profile-top, .profile-top .about-image {
   margin: 0 auto;
 }
 
