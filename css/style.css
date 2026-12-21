@@ -967,7 +967,7 @@ background-color: #fbf9d5;
   flex-direction: column;
   justify-content: center;
   height: auto;
-  min-height: 100vh;
+  min-height: 88vh;
   padding: 24px;
   box-sizing: border-box;
 }
