@@ -628,6 +628,28 @@ background-color: #fbf9d5;
   letter-spacing: 1px;
 }
 
+.about-photos {
+    margin-top: 80px;
+}
+
+.about-photo-list {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+}
+
+.about-photo-list img {
+    width: 31%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border: 2px solid #2a2f2b;
+    border-radius: 20px;
+    box-shadow: 5px 5px 0 #2a2f2b;
+    box-sizing: border-box;
+}
+
+
 /* works-picnic press */
 
 .work-page {
