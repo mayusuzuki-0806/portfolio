@@ -786,28 +786,32 @@ background-color: #fbf9d5;
 @media screen and (max-width: 1000px) {
   
 
-  .about, .works, .about-page, .work-page, .page-header{
-    width: 100%;
-    padding: 40px 20px;
-    box-sizing: border-box;
+.about, .works, .about-page, .work-page, .page-header{
+  width: 100%;
+  padding: 40px 20px;
+  box-sizing: border-box;
   }
 
-  .about {
-     padding-top: 0px;
+.about {
+  padding-top: 0px;
   }
 
-  .work-card {
-    flex-direction: column;
-  }
+.work-card {
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px 0;
+}
   
-  .work-thumb {
-    width: 100%;
-    height: auto;
+.work-thumb {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: left;
+}
 
-  }
-
-.section-big-title, .work-page h1{
+.section-big-title, .work-page h1 {
   font-size: 40px;
+  margin-bottom: 16px;
 }
 
 .about-text h2 {
@@ -891,6 +895,7 @@ background-color: #fbf9d5;
 
 
 .hamburger {
+  color: #2a2f2b;
   display: block;
   position: absolute;
   right: 20px;
