@@ -2,6 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>タイトル</title>
 <link href="css/reset.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
@@ -17,6 +18,12 @@
             <img src="img/images_TOP/Pd_12_suzuki_06.png" alt="Pd.">
         </a>
     </div>
+
+    <button class="hamburger" type="button" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
     <nav>
         <a href="about.html">
@@ -352,5 +359,10 @@
 
 </footer>
 
+<script>
+document.querySelector('.hamburger').addEventListener('click', function () {
+    document.querySelector('header').classList.toggle('is-open');
+});
+</script>
 </body>
 </html>

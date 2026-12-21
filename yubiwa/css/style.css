@@ -2105,3 +2105,305 @@ footer {
     margin: 0;
     padding: 0;
 }
+
+.hamburger {
+    display: none;
+}
+
+/* スマホ表示 */
+@media (max-width: 768px) {
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .oya {
+        width: 100%;
+        padding: 0 20px 50px;
+    }
+
+    header {
+        flex-wrap: wrap;
+        gap: 18px;
+        padding: 22px 0;
+    }
+
+    .hamburger {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        width: 44px;
+        height: 44px;
+        padding: 8px;
+        border: 1px solid #303536;
+        border-radius: 50%;
+        background-color: transparent;
+        cursor: pointer;
+    }
+
+    .hamburger span {
+        display: block;
+        width: 20px;
+        height: 2px;
+        background-color: #303536;
+        transition: 0.3s;
+    }
+
+    header.is-open .hamburger span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    header.is-open .hamburger span:nth-child(2) {
+        opacity: 0;
+    }
+
+    header.is-open .hamburger span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 18px;
+        padding: 8px 0 4px;
+    }
+
+    header.is-open nav {
+        display: flex;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    nav img {
+        width: 72px;
+    }
+
+    .main-visual,
+    .collection,
+    .pair-rings,
+    .why-palladium,
+    .why-list,
+    .journal,
+    .shop,
+    .reservation,
+    .footer-inner,
+    .about-main,
+    .about-philosophy,
+    .about-item,
+    .palladium-main,
+    .palladium-item,
+    .collection-main,
+    .collection-pair,
+    .collection-category,
+    .collection-list,
+    .pair-main,
+    .pair-single,
+    .pair-category,
+    .pair-list,
+    .journal-main,
+    .journal-category,
+    .journal-list,
+    .shop-main,
+    .shop-access,
+    .shop-stockists,
+    .reservation-main,
+    .reservation-form,
+    .privacy-main,
+    .privacy-content,
+    .company-main,
+    .company-info,
+    .company-info-item {
+        width: 100%;
+    }
+
+    .main-visual,
+    .pair-rings,
+    .journal,
+    .shop,
+    .reservation,
+    .about-main,
+    .about-item,
+    .palladium-main,
+    .palladium-item,
+    .collection-main,
+    .collection-pair,
+    .pair-main,
+    .pair-single,
+    .journal-main,
+    .shop-main,
+    .shop-access,
+    .reservation-main,
+    .privacy-main,
+    .company-main,
+    .footer-inner {
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .main-text,
+    .main-image,
+    .pair-left,
+    .pair-center,
+    .pair-right,
+    .journal-image,
+    .journal-text,
+    .shop-text,
+    .shop-image,
+    .reservation-text,
+    .reservation-img,
+    .about-main-text,
+    .about-main-graphic,
+    .about-item-image,
+    .about-item-text,
+    .palladium-main-text,
+    .palladium-main-graphic,
+    .palladium-item-image,
+    .palladium-item-text,
+    .collection-main-text,
+    .collection-main-graphic,
+    .collection-pair-text,
+    .collection-pair-image,
+    .pair-main-text,
+    .pair-main-graphic,
+    .pair-single-text,
+    .pair-single-image,
+    .journal-main-text,
+    .journal-main-graphic,
+    .shop-main-text,
+    .shop-main-graphic,
+    .shop-access-text,
+    .shop-access-map,
+    .shop-access-image,
+    .reservation-main-text,
+    .reservation-main-graphic,
+    .privacy-main-text,
+    .privacy-main-graphic,
+    .company-main-text,
+    .company-main-graphic {
+        width: 100%;
+    }
+
+    .main-title {
+        font-size: 42px;
+    }
+
+    .main-image {
+        text-align: center;
+    }
+
+    .main-image img {
+        width: 100%;
+    }
+
+    .collection {
+        margin-top: 60px;
+        padding: 50px 0;
+    }
+
+    .collection-list,
+    .pair-list,
+    .journal-list,
+    .collection-category,
+    .pair-category,
+    .journal-category,
+    .why-list {
+        flex-wrap: wrap;
+        gap: 24px 4%;
+    }
+
+    .collection-list div,
+    .collection-item,
+    .pair-item,
+    .journal-item,
+    .why-item {
+        width: 48%;
+    }
+
+    .collection-category img,
+    .pair-category img,
+    .journal-category img {
+        width: 48%;
+    }
+
+    .pair-rings {
+        padding: 30px 0 60px;
+    }
+
+    .pair-center {
+        padding-top: 0;
+    }
+
+    .why-palladium,
+    .journal,
+    .shop,
+    .reservation {
+        margin-top: 60px;
+        padding: 50px 0;
+    }
+
+    .reservation-text a img {
+        width: 260px;
+        max-width: 100%;
+    }
+
+    .rotate__cont {
+        width: 280px;
+        height: 280px;
+        margin: 0 auto;
+    }
+
+    footer {
+        padding: 40px 20px;
+    }
+
+    .footer-nav,
+    .footer-info {
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .footer-nav a,
+    .footer-info a {
+        margin: 0;
+    }
+
+    .shop-stockists-list,
+    .shop-stockists-item {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .shop-stockists-name,
+    .shop-stockists-address {
+        width: 100%;
+    }
+
+    .reservation-form-item {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .reservation-form-label,
+    .reservation-form-item input,
+    .reservation-form-item textarea {
+        width: 100%;
+    }
+
+    .company-info-text {
+        width: auto;
+        flex: 1;
+    }
+}
